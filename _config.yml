@@ -1,3 +1,5 @@
-name: Andrew J. Holbrook
+name: Holbrook Lab
 markdown: kramdown
-theme: jekyll-theme-minimal
+exclude:
+  - README.md
+  - academicons/README.md

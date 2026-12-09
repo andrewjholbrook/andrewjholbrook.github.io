@@ -1,44 +1,54 @@
 ---
 layout: default
-title: Andrew Holbrook | Home
+title: Holbrook Lab
 ---
-<!-- <div class="blurb">
-	<h1>Andrew J. Holbrook</h1>
-</div> -->
+<h1>Holbrook Lab</h1>
+<p class="subtitle">Scalable Bayesian inference &middot; UCLA Biostatistics</p>
 
-<div class="row">
-	<div class="col-1">
+<div class="intro">
+	<figure>
+		<img src="/crow.jpg" alt="Andrew Holbrook">
+		<figcaption>Photo by Jason Xu, 2026.</figcaption>
+	</figure>
+
+	<div class="about">
+		<div class="title-block">
+			<b>Andrew J. Holbrook, Ph.D.</b><br>
+			Associate Professor of Biostatistics<br>
+			Fielding School of Public Health<br>
+			University of California, Los Angeles<br>
+			<i>aholbroo[at]g.ucla.edu</i>
+		</div>
+
+		<p>
+			The Holbrook Lab develops statistical and computational methods that make Bayesian
+			inference practical for large, complex data in the biomedical and public health sciences.
+			Much of our work is in statistical phylogenetics, where we build scalable models for how
+			viruses evolve and spread, and in neuroscience, where we study brain imaging and neural
+			recordings for early detection of Alzheimer's disease. Underlying both is a methodological
+			core: new Markov chain Monte Carlo algorithms, including multiproposal and quantum
+			parallel MCMC, and high-performance implementations on GPUs and multicore hardware that
+			bring inference to millions of observations.
+		</p>
+
+		{% include icons.html %}
+	</div>
 </div>
-<div class="col-3">
-<figure>
-  <img SRC = "crow.jpg" BORDER = "0" width="85%">
-  <figcaption><small>Photo by Jason Xu, 2026.</small></figcaption>
-</figure>
+
+<h2>Research</h2>
+<div class="thumbs">
+	{% for area in site.data.areas %}
+	<a href="/research#{{ area.id }}">
+		<img src="{{ area.image }}" alt="{{ area.image_alt }}">
+		{{ area.name }}
+	</a>
+	{% endfor %}
 </div>
 
-<div class="col-3">
-<div class="title">
-	<b>Andrew J. Holbrook, Ph.D.</b><br>
-	Associate Professor of Biostatistics<br>
-	Fielding School of Public Health<br>
-	University of California, Los Angeles<br>
-	<i>aholbroo[at]g.ucla.edu</i><br>
-	<br>
-</div>
-</div>
-
-
-<div class="row">
-	<div class="col-1"></div>
-	
-
-		<a href="https://scholar.google.com/citations?user=0CGN0BoAAAAJ&hl=en"><i class="ai ai-google-scholar-square ai-3x"></i></a>
-		 &emsp; &emsp;  
-		<a href="https://arxiv.org/a/holbrook_a_1.html"><i class="ai ai-arxiv-square ai-3x"></i></a>
-				 &emsp; &emsp;  
-		<a href="https://www.researchgate.net/scientific-contributions/2111018413_Andrew_Holbrook"><i class="ai ai-researchgate-square ai-3x"></i></a>
-		 &emsp; &emsp;
-		<a href="https://www.linkedin.com/in/andrew-holbrook-34681b291/"><i class="fa fa-linkedin-square fa-3x"></i></a>
-       
-</div> 
-
+<h2>Group</h2>
+<ul class="name-strip">
+	{% for person in site.data.group.current %}
+	<li><a href="/group">{{ person.name }}</a></li>
+	{% endfor %}
+</ul>
+<p class="small"><a href="/group">Meet the group and alumni &rarr;</a></p>

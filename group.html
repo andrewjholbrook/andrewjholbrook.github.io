@@ -1,0 +1,15 @@
+---
+layout: default
+title: Holbrook Lab | Group
+---
+<h1>Group</h1>
+
+<h2>Current members</h2>
+<div class="people">
+	{% for person in site.data.group.current %}{% include person.html person=person %}{% endfor %}
+</div>
+
+<h2>Alumni</h2>
+<div class="people">
+	{% for person in site.data.group.alumni %}{% include person.html person=person %}{% endfor %}
+</div>

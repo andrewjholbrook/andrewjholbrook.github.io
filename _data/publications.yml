@@ -1,0 +1,369 @@
+# Publications. Each entry appears once here and is shown automatically
+# in the complete list and in every research area listed under `areas`.
+# kinds: preprint, chapter, article. areas: phylo, neuro, scalable,
+# parallel, mcmc, hawkes, geometry (see _data/areas.yml).
+
+- kind: preprint
+  year: 2026
+  title: "Synthetic spatiotemporal Covid-19 data replicates generated via the USPopulationSampler R package"
+  venue: "medRxiv preprint"
+  url: "https://doi.org/10.64898/2026.08.20.26360919"
+  areas: [hawkes]
+  cite: "<b>Yean R</b>, <b>Zhang J</b>, <b>Holbrook A</b>. Synthetic spatiotemporal Covid-19 data replicates generated via the USPopulationSampler R package, <i><a href=\"https://doi.org/10.64898/2026.08.20.26360919\" target=\"_blank\">medRxiv preprint</a></i>, (2026+): submitted to Scientific Data."
+
+- kind: preprint
+  year: 2026
+  title: "Stable matrix parametrizations and structured adjoints for Ornstein-Uhlenbeck processes"
+  venue: "arXiv preprint"
+  url: "https://arxiv.org/abs/2608.16401"
+  areas: [phylo]
+  cite: "Monti F, <b>Holbrook A</b>, Glatt-Holtz N, Suchard M. Stable matrix parametrizations and structured adjoints for Ornstein-Uhlenbeck processes, <i><a href=\"https://arxiv.org/abs/2608.16401\" target=\"_blank\">arXiv preprint</a></i>, (2026+): submitted to JASA."
+
+- kind: preprint
+  year: 2026
+  title: "Mad props: parallelism in MCMC through the lens of the infinite proposal limit"
+  venue: "arXiv preprint"
+  url: "https://arxiv.org/abs/2605.21899"
+  areas: [parallel, mcmc]
+  cite: "Glatt-Holtz N, <b>Holbrook A</b>, Krometis J, Mondaini C. Mad props: parallelism in MCMC through the lens of the infinite proposal limit, <i><a href=\"https://arxiv.org/abs/2605.21899\" target=\"_blank\">arXiv preprint</a></i>, (2026+): submitted to Transactions of Mathematics and its Applications."
+
+- kind: preprint
+  year: 2026
+  title: "Fast approximate Bayesian multidimensional scaling with consistency guarantees"
+  venue: "arXiv preprint"
+  url: "https://arxiv.org/abs/2605.30687"
+  areas: [scalable]
+  cite: "<b>Sheth A</b>, Smith A, <b>Holbrook A</b>. Fast approximate Bayesian multidimensional scaling with consistency guarantees, <i><a href=\"https://arxiv.org/abs/2605.30687\" target=\"_blank\">arXiv preprint</a></i>, (2026+): submitted to TMLR."
+
+- kind: preprint
+  year: 2026
+  title: "Multiproposal elliptical slice sampling"
+  venue: "arXiv preprint"
+  url: "https://arxiv.org/abs/2602.22358"
+  areas: [parallel, mcmc]
+  cite: "<b>Senn G</b>, Glatt-Holtz N, Carigi J, <b>Holbrook A</b>, Tjelmeland H. Multiproposal elliptical slice sampling, <i><a href=\"https://arxiv.org/abs/2602.22358\" target=\"_blank\">arXiv preprint</a></i>, (2026+): working paper."
+
+- kind: preprint
+  year: 2026
+  title: "Bayesian semi-blind deconvolution at scale"
+  venue: "arXiv preprint"
+  url: "https://arxiv.org/abs/2601.09677"
+  areas: [scalable]
+  cite: "<b>Senn G</b>, Tjelmeland H, Glatt-Holtz N, Walker M, <b>Holbrook A</b>. Bayesian semi-blind deconvolution at scale, <i><a href=\"https://arxiv.org/abs/2601.09677\" target=\"_blank\">arXiv preprint</a></i>, (2026+): submitted to JCGS."
+
+- kind: preprint
+  year: 2025
+  title: "Tau drives cell specific functional isolation of the hippocampal formation"
+  venue: "bioRxiv preprint"
+  url: "https://doi.org/10.1101/2025.08.10.669580"
+  areas: [neuro]
+  cite: "Zwang T, <b>Zhang J</b>, Gelb-Bicknell R, Wolf N, Chanchykov V, Zhu H, Agastra E, Devine A, <b>O'Dell R</b>, <b>Holbrook A</b>, Bennett R, Hyman B. Tau drives cell specific functional isolation of the hippocampal formation, <i><a href=\"https://doi.org/10.1101/2025.08.10.669580\" target=\"_blank\">bioRxiv preprint</a></i>, (2025+): submitted to Science."
+
+- kind: preprint
+  year: 2024
+  title: "Scaling Hawkes processes to one million COVID-19 cases"
+  venue: "arXiv preprint"
+  url: "https://arxiv.org/abs/2407.11349"
+  areas: [scalable, hawkes]
+  cite: "Ko S, Suchard M, <b>Holbrook A</b>. Scaling Hawkes processes to one million COVID-19 cases, <i><a href=\"https://arxiv.org/abs/2407.11349\" target=\"_blank\">arXiv preprint</a></i>, (2024+): working paper."
+
+- kind: preprint
+  year: 2023
+  title: "The evolutionary history of hepaciviruses"
+  venue: "bioRxiv preprint"
+  url: "https://doi.org/10.1101/2023.06.30.547218"
+  areas: [phylo]
+  cite: "Li Y, Ghafari M, <b>Holbrook A</b>, Boonen I, Amor N, Catalano S, Webster J, et al. The evolutionary history of hepaciviruses, <i><a href=\"https://doi.org/10.1101/2023.06.30.547218\" target=\"_blank\">bioRxiv preprint</a></i>, (2023+): working paper."
+
+- kind: chapter
+  year: 2026
+  title: "Sacred and profane: from the involutive theory of MCMC to helpful Hamiltonian hacks"
+  venue: "Handbook of Markov Chain Monte Carlo, 2nd ed."
+  url: "http://arxiv.org/abs/2410.17398"
+  areas: [mcmc]
+  cite: "Glatt-Holtz N, <b>Holbrook A</b>, Krometis J, Mondaini C, <b>Sheth A</b>. \"Sacred and profane: from the involutive theory of MCMC to helpful Hamiltonian hacks.\" In Craiu, R.V., Vats, D., Jones, G.L., Brooks, S., Gelman, A., Meng, X.L. (eds.). Handbook of Markov Chain Monte Carlo, Second Edition, (2026): Routledge. <i><a href=\"http://arxiv.org/abs/2410.17398\" target=\"_blank\">arXiv preprint</a></i>"
+
+- kind: chapter
+  year: 2026
+  title: "Scaling Hawkes processes"
+  venue: "Gun Violence: The Statistical Issues"
+  url: "http://arxiv.org/abs/2607.16081"
+  areas: [scalable, hawkes]
+  cite: "Ko S, <b>Zhang J</b>, <b>Holbrook A</b>. “Scaling Hawkes Processes.” In Loeffler, C., Rosenberger, J.L., and Xue, L. (eds.). Gun Violence: The Statistical Issues, (2026): Routledge. <i><a href=\"http://arxiv.org/abs/2607.16081\" target=\"_blank\">arXiv preprint</a></i>"
+
+- kind: chapter
+  year: 2022
+  title: "Computational statistics and data science in the twenty-first century"
+  venue: "Computational Statistics in Data Science"
+  url: "https://doi.org/10.1002/9781118445112.stat08324"
+  pdf: "/papers/21.pdf"
+  areas: [scalable, parallel]
+  cite: "<b>Holbrook A</b>, Nishimura A, Ji X, Suchard M. \"Computational statistics and data science in the twenty-first century.\" In Piegorsch, W.W., Levine, R.A., Zhang, H.H., and Lee, T.C.M. (eds.). Computational Statistics in Data Science, (2022): John Wiley & Sons. <b><a href=\"https://doi.org/10.1002/9781118445112.stat08324\" target=\"_blank\"> DOI</a></b>, <b><a href=\"/papers/21.pdf\" target=\"_blank\"> PDF</a></b>"
+
+- kind: article
+  year: 2026
+  title: "Sparse Bayesian multidimensional scaling(s)"
+  venue: "Computational Statistics"
+  url: "https://doi.org/10.1007/s00180-025-01696-1"
+  pdf: "/papers/Sheth.pdf"
+  areas: [scalable]
+  cite: "<b>Sheth A</b>, Smith A, <b>Holbrook A</b>. Sparse Bayesian multidimensional scaling(s), <i><a href=\"https://doi.org/10.1007/s00180-025-01696-1\" target=\"_blank\">Computational Statistics</a></i>, 41.12 (2026). <a href=\"/papers/Sheth.pdf\" target=\"_blank\"><b>PDF</b></a>"
+
+- kind: article
+  year: 2025
+  title: "BEAST X for Bayesian phylogenetic, phylogeographic and phylodynamic inference"
+  venue: "Nature Methods"
+  url: "https://www.nature.com/articles/s41592-025-02751-x"
+  pdf: "/papers/natmeth.pdf"
+  areas: [phylo]
+  cite: "Baele G, Ji X, Hassler G, McCrone J, Shao Y, Zhang Z, <b>Holbrook A</b>, Lemey P, Drummond A, Rambaut A, Suchard M. BEAST X for Bayesian phylogenetic, phylogeographic and phylodynamic inference, <i><a href=\"https://www.nature.com/articles/s41592-025-02751-x\" target=\"_blank\">Nature Methods</a></i>, 22 (2025): 1653–1656. <a href=\"/papers/natmeth.pdf\" target=\"_blank\"><b>PDF</b></a>"
+
+- kind: article
+  year: 2025
+  title: "Quantum speedups for multiproposal MCMC"
+  venue: "Bayesian Analysis"
+  url: "https://doi.org/10.1214/25-BA1546"
+  areas: [parallel, mcmc]
+  cite: "Lin C, Chen K, Lemey P, Suchard M, <b>Holbrook A</b>, Hsieh M. Quantum speedups for multiproposal MCMC, <i><a href=\"https://doi.org/10.1214/25-BA1546\" target=\"_blank\">Bayesian Analysis</a></i>, (2025): in press."
+
+- kind: article
+  year: 2025
+  title: "Scalable generative modeling of weighted graphs"
+  venue: "Transactions of Machine Learning Research"
+  url: "https://openreview.net/forum?id=yWKkBOcD18"
+  areas: [scalable]
+  cite: "<b>Williams R</b>, Nalisnick E, <b>Holbrook A</b>. Scalable generative modeling of weighted graphs, <i><a href=\"https://openreview.net/forum?id=yWKkBOcD18\" target=\"_blank\">Transactions of Machine Learning Research</a></i>, (2025)."
+
+- kind: article
+  year: 2025
+  title: "Embracing uncertainty in \"small data\" problems: estimating earthquakes from historical anecdotes"
+  venue: "Journal of Geophysical Research: Machine Learning and Computation"
+  url: "https://doi.org/10.1029/2025JH000667"
+  pdf: "/papers/tsunami.pdf"
+  areas: []
+  cite: "Glatt-Holtz N, Harris R, <b>Holbrook A</b>, Krometis J, Kurniawan Y, Ringer H, Whitehead J. Embracing uncertainty in \"small data\" problems: estimating earthquakes from historical anecdotes, <i><a href=\"https://doi.org/10.1029/2025JH000667\" target=\"_blank\">Journal of Geophysical Research: Machine Learning and Computation</a></i>, 2.3 (2025): e2025JH000667. <a href=\"/papers/tsunami.pdf\" target=\"_blank\"><b>PDF</b></a>"
+
+- kind: article
+  year: 2024
+  title: "On the surprising effectiveness of a simple matrix exponential derivative approximation, with application to global SARS-CoV-2"
+  venue: "Proceedings of the National Academy of Sciences"
+  url: "https://doi.org/10.1073/pnas.2318989121"
+  pdf: "/papers/pnas.pdf"
+  areas: [phylo, scalable]
+  cite: "Didier G, Glatt-Holtz N, <b>Holbrook A</b>, Magee A, Suchard M. On the surprising effectiveness of a simple matrix exponential derivative approximation, with application to global SARS-CoV-2, <i><a href=\"https://doi.org/10.1073/pnas.2318989121\" target=\"_blank\">Proceedings of the National Academy of Sciences</a></i>, 121.3 (2024): e2318989121. <a href=\"/papers/pnas.pdf\" target=\"_blank\"><b>PDF</b></a>"
+
+- kind: article
+  year: 2024
+  title: "A spatially varying hierarchical random effects model for longitudinal macular structural data in glaucoma patients"
+  venue: "Annals of Applied Statistics"
+  url: "http://dx.doi.org/10.1214/24-AOAS1944"
+  pdf: "/papers/ericasu.pdf"
+  areas: [neuro]
+  cite: "<b>Su E</b>, Weiss R, Nouri-Mahdavi K, <b>Holbrook A</b>. A spatially varying hierarchical random effects model for longitudinal macular structural data in glaucoma patients, <i><a href=\"http://dx.doi.org/10.1214/24-AOAS1944\" target=\"_blank\">Annals of Applied Statistics</a></i>, 18.4 (2024): 3444-3466. <a href=\"/papers/ericasu.pdf\" target=\"_blank\"><b>PDF</b></a>"
+
+- kind: article
+  year: 2024
+  title: "Parallel MCMC algorithms: theoretical foundations, algorithm design, case studies"
+  venue: "Transactions of Mathematics and its Applications"
+  url: "https://doi.org/10.1093/imatrm/tnae004"
+  pdf: "/papers/pmcmc.pdf"
+  areas: [parallel, mcmc]
+  cite: "Glatt-Holtz N, <b>Holbrook A</b>, Krometis J, Mondaini C. Parallel MCMC algorithms: theoretical foundations, algorithm design, case studies, <i><a href=\"https://doi.org/10.1093/imatrm/tnae004\" target=\"_blank\">Transactions of Mathematics and its Applications</a></i>, 8.2 (2024). <a href=\"/papers/pmcmc.pdf\" target=\"_blank\"><b>PDF</b></a>"
+
+- kind: article
+  year: 2024
+  title: "Random-effects substitution models for phylogenetics via scalable gradient approximations"
+  venue: "Systematic Biology"
+  url: "https://doi.org/10.1093/sysbio/syae019"
+  pdf: "/papers/syae019-2.pdf"
+  areas: [phylo, scalable]
+  cite: "Magee A, <b>Holbrook A</b>, Pekar J, Caviedes-Solis I, Matsen F IV, Baele G, Wertheim J, Ji X, Lemey P, Suchard M. Random-effects substitution models for phylogenetics via scalable gradient approximations, <i><a href=\"https://doi.org/10.1093/sysbio/syae019\" target=\"_blank\">Systematic Biology</a></i>, 73.3 (2024): 562–578. <a href=\"/papers/syae019-2.pdf\" target=\"_blank\"><b>PDF</b></a>"
+
+- kind: article
+  year: 2024
+  title: "ANTsX neuroimaging-derived structural phenotypes of UK Biobank"
+  venue: "Scientific Reports"
+  url: "https://doi.org/10.1038/s41598-024-59440-6"
+  pdf: "/papers/ANTsUKB.pdf"
+  areas: [neuro]
+  cite: "Tustison N, Yassa M, Rizvi B, Cook P, <b>Holbrook A</b>, Sathishkumar M, Tustison M, Gee J, Stone J, Avants B. ANTsX neuroimaging-derived structural phenotypes of UK Biobank, <i><a href=\"https://doi.org/10.1038/s41598-024-59440-6\" target=\"_blank\">Scientific Reports</a></i>, 14.8848 (2024). <a href=\"/papers/ANTsUKB.pdf\" target=\"_blank\"><b>PDF</b></a>"
+
+- kind: article
+  year: 2023
+  title: "A quantum parallel Markov chain Monte Carlo"
+  venue: "Journal of Computational and Graphical Statistics"
+  url: "https://doi.org/10.1080/10618600.2023.2195890"
+  pdf: "/papers/qpmcmc.pdf"
+  areas: [parallel, mcmc]
+  cite: "<b>Holbrook A</b>. A quantum parallel Markov chain Monte Carlo, <i><a href=\"https://doi.org/10.1080/10618600.2023.2195890\" target=\"_blank\">Journal of Computational and Graphical Statistics</a></i>, 32.4 (2023): 1402-1415. <a href=\"/papers/qpmcmc.pdf\" target=\"_blank\"><b>PDF</b></a>"
+
+- kind: article
+  year: 2023
+  title: "Accelerating Bayesian inference of dependency between mixed-type biological traits"
+  venue: "PLOS Computational Biology"
+  url: "https://doi.org/10.1371/journal.pcbi.1011419"
+  pdf: "/papers/journal.pcbi.1011419.pdf"
+  areas: [phylo, scalable]
+  cite: "Zhang Z, Nishimura A, Trovão S, Cherry J, <b>Holbrook A</b>, Ji X, Lemey P, Suchard M. Accelerating Bayesian inference of dependency between mixed-type biological traits, <i><a href=\"https://doi.org/10.1371/journal.pcbi.1011419\" target=\"_blank\">PLOS Computational Biology</a></i>, 19.8 (2023): e1011419. <a href=\"/papers/journal.pcbi.1011419.pdf\" target=\"_blank\"><b>PDF</b></a>"
+
+- kind: article
+  year: 2023
+  title: "Generating MCMC proposals by randomly rotating the regular simplex"
+  venue: "Journal of Multivariate Analysis"
+  url: "https://doi.org/10.1016/j.jmva.2022.105106"
+  pdf: "/papers/simpl.pdf"
+  areas: [parallel, mcmc]
+  cite: "<b>Holbrook A</b>. Generating MCMC proposals by randomly rotating the regular simplex, <i><a href=\"https://doi.org/10.1016/j.jmva.2022.105106\" target=\"_blank\">Journal of Multivariate Analysis</a></i>, 194 (2023): 105106. <a href=\"/papers/simpl.pdf\" target=\"_blank\"><b>PDF</b></a>"
+
+- kind: article
+  year: 2022
+  title: "Principled, practical, flexible, fast: a new approach to phylogenetic factor analysis"
+  venue: "Methods in Ecology and Evolution"
+  url: "https://doi.org/10.1111/2041-210X.13920"
+  pdf: "/papers/ppff.pdf"
+  areas: [phylo]
+  cite: "Hassler G, Gallone B, Aristide L, Allen W, Tolkoff M, <b>Holbrook A</b>, Baele G, Lemey P, Suchard M. Principled, practical, flexible, fast: a new approach to phylogenetic factor analysis, <i><a href=\"https://doi.org/10.1111/2041-210X.13920\" target=\"_blank\">Methods in Ecology and Evolution</a></i>, 13 (2022): 2181-2197. <a href=\"/papers/ppff.pdf\" target=\"_blank\"><b>PDF</b></a>"
+
+- kind: article
+  year: 2022
+  title: "From viral evolution to spatial contagion: a biologically modulated Hawkes model"
+  venue: "Bioinformatics"
+  url: "https://doi.org/10.1093/bioinformatics/btac027"
+  pdf: "/papers/phyloHawkes.pdf"
+  areas: [phylo, hawkes]
+  cite: "<b>Holbrook A</b>, Ji X, Suchard M. From viral evolution to spatial contagion: a biologically modulated Hawkes model, <i><a href=\"https://doi.org/10.1093/bioinformatics/btac027\" target=\"_blank\">Bioinformatics</a></i>, 38.7 (2022): 1846-1856. <a href=\"/papers/phyloHawkes.pdf\" target=\"_blank\"><b>PDF</b></a>"
+
+- kind: article
+  year: 2022
+  title: "Bayesian mitigation of spatial coarsening for a Hawkes model applied to gunfire, wildfire and viral contagion"
+  venue: "Annals of Applied Statistics"
+  url: "http://dx.doi.org/10.1214/21-AOAS1517"
+  pdf: "/papers/spatialCoarsening.pdf"
+  areas: [hawkes]
+  cite: "<b>Holbrook A</b>, Ji X, Suchard M. Bayesian mitigation of spatial coarsening for a Hawkes model applied to gunfire, wildfire and viral contagion, <i><a href=\"http://dx.doi.org/10.1214/21-AOAS1517\" target=\"_blank\">Annals of Applied Statistics</a></i>, 16.1 (2022): 573-595. <a href=\"/papers/spatialCoarsening.pdf\" target=\"_blank\"><b>PDF</b></a>"
+
+- kind: article
+  year: 2021
+  title: "ANTsX: A dynamic ecosystem for quantitative biological and medical imaging"
+  venue: "Scientific Reports"
+  url: "https://doi.org/10.1038/s41598-021-87564-6"
+  pdf: "/papers/ANTsX.pdf"
+  areas: [neuro]
+  cite: "Tustison N, Cook P, <b>Holbrook A</b>, et al. ANTsX: A dynamic ecosystem for quantitative biological and medical imaging, <i><a href=\"https://doi.org/10.1038/s41598-021-87564-6\" target=\"_blank\">Scientific Reports</a></i>, 11.9068 (2021). <a href=\"/papers/ANTsX.pdf\" target=\"_blank\"><b>PDF</b></a>"
+
+- kind: article
+  year: 2021
+  title: "Scalable Bayesian inference for self-excitatory stochastic processes applied to big American gunfire data"
+  venue: "Statistics and Computing"
+  url: "https://doi.org/10.1007/s11222-020-09980-4"
+  pdf: "/papers/DCGunfire.pdf"
+  areas: [scalable, parallel, hawkes]
+  cite: "<b>Holbrook A</b>, Loeffler C, Flaxman S, Suchard M. Scalable Bayesian inference for self-excitatory stochastic processes applied to big American gunfire data, <i><a href=\"https://doi.org/10.1007/s11222-020-09980-4\" target=\"_blank\">Statistics and Computing</a></i>, 31.4 (2021). <a href=\"/papers/DCGunfire.pdf\" target=\"_blank\"><b>PDF</b></a>"
+
+- kind: article
+  year: 2021
+  title: "Massive parallelization boosts big Bayesian multidimensional scaling"
+  venue: "Journal of Computational and Graphical Statistics"
+  url: "https://doi.org/10.1080/10618600.2020.1754226"
+  pdf: "/papers/massive.pdf"
+  areas: [phylo, scalable, parallel]
+  cite: "<b>Holbrook A</b>, Lemey P, Baele G, Dellicour S, Brockmann D, Rambaut A, Suchard M. Massive parallelization boosts big Bayesian multidimensional scaling, <i><a href=\"https://doi.org/10.1080/10618600.2020.1754226\" target=\"_blank\">Journal of Computational and Graphical Statistics</a></i>, 30.1 (2021): 11-24. <a href=\"/papers/massive.pdf\" target=\"_blank\"><b>PDF</b></a>"
+
+- kind: article
+  year: 2020
+  title: "Anterolateral entorhinal cortex thickness as a new biomarker for early detection of Alzheimer’s disease"
+  venue: "Alzheimer's & Dementia: Diagnosis, Assessment & Disease Monitoring"
+  url: "https://alz-journals.onlinelibrary.wiley.com/doi/full/10.1002/dad2.12068"
+  pdf: "/papers/dad2.12068.pdf"
+  areas: [neuro]
+  cite: "<b>Holbrook A</b>, Tustison N, Marquez F, Roberts J, Yassa M, Gillen D. Anterolateral entorhinal cortex thickness as a new biomarker for early detection of Alzheimer’s disease, <i><a href=\"https://alz-journals.onlinelibrary.wiley.com/doi/full/10.1002/dad2.12068\" target=\"_blank\">Alzheimer's & Dementia: Diagnosis, Assessment & Disease Monitoring</a></i>, 12.1 (2020). <a href=\"/papers/dad2.12068.pdf\" target=\"_blank\"><b>PDF</b></a>"
+
+- kind: article
+  year: 2020
+  title: "Gradients <i>do</i> grow on trees: a linear-time O(N)-dimensional gradient for statistical phylogenetics"
+  venue: "Molecular Biology and Evolution"
+  url: "https://doi.org/10.1093/molbev/msaa130"
+  pdf: "/papers/msaa130.pdf"
+  areas: [phylo, scalable]
+  cite: "Ji X, Zhang Z, <b>Holbrook A</b>, Nishimura A, Baele G, Rambaut A, Lemey P, Suchard M. Gradients <i>do</i> grow on trees: a linear-time O(N)-dimensional gradient for statistical phylogenetics, <i><a href=\"https://doi.org/10.1093/molbev/msaa130\" target=\"_blank\">Molecular Biology and Evolution</a></i>, 37.10 (2020): 3047–3060. <a href=\"/papers/msaa130.pdf\" target=\"_blank\"><b>PDF</b></a>"
+
+- kind: article
+  year: 2020
+  title: "Nonparametric Fisher geometry with application to density estimation"
+  venue: "Proceedings of the 36th Conference on Uncertainty in Artificial Intelligence (UAI)"
+  url: "http://proceedings.mlr.press/v124/holbrook20a.html"
+  pdf: "http://www.auai.org/uai2020/proceedings/58_main_paper.pdf"
+  areas: [geometry]
+  cite: "Shahbaba B, Lan S, Streets J, <b>Holbrook A</b>. Nonparametric Fisher geometry with application to density estimation, <i><a href=\"http://proceedings.mlr.press/v124/holbrook20a.html\" target=\"_blank\">Proceedings of the 36th Conference on Uncertainty in Artificial Intelligence (UAI)</a></i>, in PMLR 124 (2020): 101-110. <a href=\"http://www.auai.org/uai2020/proceedings/58_main_paper.pdf\" target=\"_blank\"><b>PDF</b></a>"
+
+- kind: article
+  year: 2020
+  title: "Estimating prediction error for complex samples"
+  venue: "Canadian Journal of Statistics"
+  url: "https://doi.org/10.1002/cjs.11527"
+  pdf: "/papers/HTE.pdf"
+  areas: []
+  cite: "<b>Holbrook A</b>, Lumley T, Gillen D. Estimating prediction error for complex samples, <i><a href=\"https://doi.org/10.1002/cjs.11527\" target=\"_blank\">Canadian Journal of Statistics</a></i>, 48.2 (2020): 204-221. <a href=\"/papers/HTE.pdf\" target=\"_blank\"><b>PDF</b></a>"
+
+- kind: article
+  year: 2020
+  title: "Flexible Bayesian Dynamic Modeling of Correlation and Covariance Matrices"
+  venue: "Bayesian Analysis"
+  url: "https://projecteuclid.org/euclid.ba/1572858051"
+  pdf: "/papers/Lan.pdf"
+  areas: [neuro, mcmc, geometry]
+  cite: "Lan S, <b>Holbrook A</b>, Elias G, Fortin N, Ombao H, Shahbaba B. Flexible Bayesian Dynamic Modeling of Correlation and Covariance Matrices, <i><a href=\"https://projecteuclid.org/euclid.ba/1572858051\" target=\"_blank\">Bayesian Analysis</a></i>, 15.4 (2020): 1199-1228. <a href=\"/papers/Lan.pdf\" target=\"_blank\"><b>PDF</b></a>"
+
+- kind: article
+  year: 2019
+  title: "Longitudinal mapping of cortical thickness measurements: an Alzheimer’s Disease Neuroimaging Initiative-based evaluation study"
+  venue: "Journal of Alzheimer's Disease"
+  url: "https://content.iospress.com/articles/journal-of-alzheimers-disease/jad190283"
+  pdf: "/papers/tustison.pdf"
+  areas: [neuro]
+  cite: "Tustison N, <b>Holbrook A</b>, Avants B, Roberts J, Cook P, Reagh Z, Stone J, Gillen D, Yassa M. Longitudinal mapping of cortical thickness measurements: an Alzheimer’s Disease Neuroimaging Initiative-based evaluation study, <i><a href=\"https://content.iospress.com/articles/journal-of-alzheimers-disease/jad190283\" target=\"_blank\">Journal of Alzheimer's Disease</a></i>, 71.1 (2019): 165-183. <a href=\"/papers/tustison.pdf\" target=\"_blank\"><b>PDF</b></a>"
+
+- kind: article
+  year: 2019
+  title: "Neural network gradient Hamiltonian Monte Carlo"
+  venue: "Computational Statistics"
+  url: "https://link.springer.com/article/10.1007/s00180-018-00861-z"
+  pdf: "/papers/Li.pdf"
+  areas: [scalable, mcmc]
+  cite: "Li L, <b>Holbrook A</b>, Shahbaba B, Baldi P. Neural network gradient Hamiltonian Monte Carlo, <i><a href=\"https://link.springer.com/article/10.1007/s00180-018-00861-z\" target=\"_blank\">Computational Statistics</a></i>, 34.1 (2019): 281-299. <a href=\"/papers/Li.pdf\" target=\"_blank\"><b>PDF</b></a>"
+
+- kind: article
+  year: 2018
+  title: "Differentiating the pseudo determinant"
+  venue: "Linear Algebra and its Applications"
+  url: "https://doi.org/10.1016/j.laa.2018.03.018"
+  pdf: "/papers/pseudo.pdf"
+  areas: [geometry]
+  cite: "<b>Holbrook A</b>. Differentiating the pseudo determinant, <i><a href=\"https://doi.org/10.1016/j.laa.2018.03.018\" target=\"_blank\">Linear Algebra and its Applications</a></i>, 548 (2018): 293-304. <a href=\"/papers/pseudo.pdf\" target=\"_blank\"><b>PDF</b></a>"
+
+- kind: article
+  year: 2018
+  title: "Geodesic Lagrangian Monte Carlo over the space of positive definite matrices: with application to Bayesian spectral density estimation"
+  venue: "Journal of Statistical Computation and Simulation"
+  url: "https://doi.org/10.1080/00949655.2017.1416470"
+  pdf: "/papers/PD.pdf"
+  areas: [mcmc, geometry]
+  cite: "<b>Holbrook A</b>, Lan S, Vandenberg-Rodes A, Shahbaba B. Geodesic Lagrangian Monte Carlo over the space of positive definite matrices: with application to Bayesian spectral density estimation, <i><a href=\"https://doi.org/10.1080/00949655.2017.1416470\" target=\"_blank\">Journal of Statistical Computation and Simulation</a></i>, 88.5 (2018): 982-1002. <a href=\"/papers/PD.pdf\" target=\"_blank\"><b>PDF</b></a>"
+
+- kind: article
+  year: 2017
+  title: "A Bayesian supervised dual‐dimensionality reduction model for simultaneous decoding of LFP and spike train signals"
+  venue: "Stat"
+  url: "https://doi.org/10.1002/sta4.137"
+  pdf: "/papers/sDDRmodel.pdf"
+  areas: [neuro]
+  cite: "<b>Holbrook A</b>, Vandenberg-Rodes A, Fortin N, Shahbaba B. A Bayesian supervised dual‐dimensionality reduction model for simultaneous decoding of LFP and spike train signals, <i><a href=\"https://doi.org/10.1002/sta4.137\" target=\"_blank\">Stat</a></i>, 6.1 (2017): 53-67. <a href=\"/papers/sDDRmodel.pdf\" target=\"_blank\"><b>PDF</b></a>"
+
+- kind: article
+  year: 2017
+  title: "Attitudes toward potential participant registries"
+  venue: "Journal of Alzheimer's Disease"
+  url: "https://content.iospress.com/articles/journal-of-alzheimers-disease/jad160873"
+  pdf: "/papers/Grill.pdf"
+  areas: [neuro]
+  cite: "Grill J, <b>Holbrook A</b>, Pierce A, Hoang D, Gillen D. Attitudes toward potential participant registries, <i><a href=\"https://content.iospress.com/articles/journal-of-alzheimers-disease/jad160873\" target=\"_blank\">Journal of Alzheimer's Disease</a></i>, 56.3 (2017): 939-946. <a href=\"/papers/Grill.pdf\" target=\"_blank\"><b>PDF</b></a>"
