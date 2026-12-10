@@ -37,14 +37,14 @@ current:
 
   - name: Antoinette Fang
     role: PhD student
-    expertise: Bayesian phylogenetics
+    expertise: Bayesian phylogenetics and generative models
     links:
       - {label: ORCID, url: "https://orcid.org/0009-0007-0659-2640"}
       - {label: LinkedIn, url: "https://www.linkedin.com/in/antoinette-fang/"}
 
   - name: Rithy Techavoan Yean
     role: MDSH student
-    expertise: Synthetic spatiotemporal population data; author of the USPopulationSampler R package
+    expertise: Data science and epidemiology
     links:
       - {label: GitHub, url: "https://github.com/Techavoan"}
       - {label: USPopulationSampler, url: "https://cran.r-project.org/package=USPopulationSampler"}
@@ -80,8 +80,9 @@ alumni:
   - name: Guillermina Senn
     role: Visiting Graduate Researcher, 2024 to 2025
     expertise: Multiproposal and elliptical slice sampling; Bayesian deconvolution at scale
-    now: Norwegian University of Science and Technology
+    now: Norwegian Computing Center
     links:
+      - {label: Website, url: "https://guillerminasenn.github.io"}
       - {label: "Multiproposal elliptical slice sampling (arXiv)", url: "https://arxiv.org/abs/2602.22358"}
       - {label: "Bayesian semi-blind deconvolution at scale (arXiv)", url: "https://arxiv.org/abs/2601.09677"}
 

@@ -29,6 +29,10 @@ so it shows as a small "medRxiv" tag. A preprint needs no `venue` or `url`,
 because its title links to the preprint. When it is published, change its
 `kind`, add `venue` and `url`, and keep the identifier so the symbol stays.
 
+A book chapter takes `book_url`, the book's page at its publisher. The book
+title next to the chapter links to it. In the complete list the link is part
+of the chapter's `cite` text, so put the same address there.
+
 Research illustrations are 900 by 600 pixel (3:2) images in `images/research/`.
 
 To add a headshot, put a square image in `images/group/` and add

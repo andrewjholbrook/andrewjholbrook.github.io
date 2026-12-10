@@ -13,6 +13,10 @@
 # A preprint needs no `venue` or `url`: its title links to the preprint.
 # When it is published, change `kind`, add `venue` and `url`, and keep
 # the identifier so the symbol stays.
+#
+# A book chapter takes `book_url`, the book's page at its publisher. The
+# book title in `venue` links to it; link the book title inside `cite`
+# to the same address.
 
 - kind: preprint
   year: 2026
@@ -89,27 +93,30 @@
   year: 2026
   title: "Sacred and profane: from the involutive theory of MCMC to helpful Hamiltonian hacks"
   venue: "Handbook of Markov Chain Monte Carlo, 2nd ed."
+  book_url: "https://doi.org/10.1201/9781003453420"
   arxiv: "2410.17398"
   areas: [mcmc]
-  cite: "Glatt-Holtz N, <b>Holbrook A</b>, Krometis J, Mondaini C, <b>Sheth A</b>. \"Sacred and profane: from the involutive theory of MCMC to helpful Hamiltonian hacks.\" In Craiu, R.V., Vats, D., Jones, G.L., Brooks, S., Gelman, A., Meng, X.L. (eds.). Handbook of Markov Chain Monte Carlo, Second Edition, (2026): Routledge."
+  cite: "Glatt-Holtz N, <b>Holbrook A</b>, Krometis J, Mondaini C, <b>Sheth A</b>. \"Sacred and profane: from the involutive theory of MCMC to helpful Hamiltonian hacks.\" In Craiu, R.V., Vats, D., Jones, G.L., Brooks, S., Gelman, A., Meng, X.L. (eds.). <i><a href=\"https://doi.org/10.1201/9781003453420\" target=\"_blank\">Handbook of Markov Chain Monte Carlo, Second Edition</a></i>, (2026): Routledge."
 
 - kind: chapter
   year: 2026
   title: "Scaling Hawkes processes"
   venue: "Gun Violence: The Statistical Issues"
+  book_url: "https://doi.org/10.1201/9781003430773"
   arxiv: "2607.16081"
   areas: [scalable, hawkes]
-  cite: "Ko S, <b>Zhang J</b>, <b>Holbrook A</b>. “Scaling Hawkes Processes.” In Loeffler, C., Rosenberger, J.L., and Xue, L. (eds.). Gun Violence: The Statistical Issues, (2026): Routledge."
+  cite: "Ko S, <b>Zhang J</b>, <b>Holbrook A</b>. “Scaling Hawkes Processes.” In Loeffler, C., Rosenberger, J.L., and Xue, L. (eds.). <i><a href=\"https://doi.org/10.1201/9781003430773\" target=\"_blank\">Gun Violence: The Statistical Issues</a></i>, (2026): Routledge."
 
 - kind: chapter
   year: 2022
   title: "Computational statistics and data science in the twenty-first century"
   venue: "Computational Statistics in Data Science"
+  book_url: "https://www.wiley.com/en-us/Computational+Statistics+in+Data+Science-p-9781119561071"
   url: "https://doi.org/10.1002/9781118445112.stat08324"
   arxiv: "2204.05530"
   pdf: "/papers/21.pdf"
   areas: [scalable, parallel]
-  cite: "<b>Holbrook A</b>, Nishimura A, Ji X, Suchard M. \"Computational statistics and data science in the twenty-first century.\" In Piegorsch, W.W., Levine, R.A., Zhang, H.H., and Lee, T.C.M. (eds.). Computational Statistics in Data Science, (2022): John Wiley & Sons. <b><a href=\"https://doi.org/10.1002/9781118445112.stat08324\" target=\"_blank\"> DOI</a></b>, <b><a href=\"/papers/21.pdf\" target=\"_blank\"> PDF</a></b>"
+  cite: "<b>Holbrook A</b>, Nishimura A, Ji X, Suchard M. \"Computational statistics and data science in the twenty-first century.\" In Piegorsch, W.W., Levine, R.A., Zhang, H.H., and Lee, T.C.M. (eds.). <i><a href=\"https://www.wiley.com/en-us/Computational+Statistics+in+Data+Science-p-9781119561071\" target=\"_blank\">Computational Statistics in Data Science</a></i>, (2022): John Wiley & Sons. <b><a href=\"https://doi.org/10.1002/9781118445112.stat08324\" target=\"_blank\"> DOI</a></b>, <b><a href=\"/papers/21.pdf\" target=\"_blank\"> PDF</a></b>"
 
 - kind: article
   year: 2026
@@ -238,7 +245,7 @@
   url: "https://doi.org/10.1016/j.jmva.2022.105106"
   arxiv: "2110.06445"
   pdf: "/papers/simpl.pdf"
-  areas: [parallel, mcmc]
+  areas: [parallel, mcmc, geometry]
   cite: "<b>Holbrook A</b>. Generating MCMC proposals by randomly rotating the regular simplex, <i><a href=\"https://doi.org/10.1016/j.jmva.2022.105106\" target=\"_blank\">Journal of Multivariate Analysis</a></i>, 194 (2023): 105106. <a href=\"/papers/simpl.pdf\" target=\"_blank\"><b>PDF</b></a>"
 
 - kind: article

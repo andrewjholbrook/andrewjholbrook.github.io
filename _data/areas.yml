@@ -50,13 +50,13 @@
   image_caption: Success probability of Grover's quantum search, from <a href="https://doi.org/10.1080/10618600.2023.2195890" target="_blank">A quantum parallel Markov chain Monte Carlo</a> (JCGS, 2023).
   blurb: >-
     We use GPUs, multicore CPUs and vectorized instructions to speed up
-    inference, and we study how quantum computers can accelerate Markov
-    chain Monte Carlo. Our <a href="/software">open-source libraries</a>,
-    including hpHawkes and MassiveMDS, put these speedups into practice.
+    inference, and we study how quantum computers can accelerate MCMC. Our
+    <a href="/software">open-source libraries</a>, including hpHawkes and
+    MassiveMDS, put these speedups into practice.
 
 - id: mcmc
   short: "MCMC"
-  name: Markov chain Monte Carlo
+  name: MCMC
   image: /images/research/mcmc.png
   image_alt: A simplex whose vertices serve as Monte Carlo proposals for a Gaussian target
   image_caption: One iteration of the simplicial sampler, from <a href="https://doi.org/10.1016/j.jmva.2022.105106" target="_blank">Generating MCMC proposals by randomly rotating the regular simplex</a> (JMVA, 2023).
