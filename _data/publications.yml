@@ -55,7 +55,7 @@
   title: "Multiproposal elliptical slice sampling"
   arxiv: "2602.22358"
   areas: [parallel, mcmc]
-  cite: "<b>Senn G</b>, Glatt-Holtz N, Carigi J, <b>Holbrook A</b>, Tjelmeland H. Multiproposal elliptical slice sampling, (2026+): working paper."
+  cite: "<b>Senn G</b>, Glatt-Holtz N, Carigi G, <b>Holbrook A</b>, Tjelmeland H. Multiproposal elliptical slice sampling, (2026+): working paper."
 
 - kind: preprint
   year: 2026
