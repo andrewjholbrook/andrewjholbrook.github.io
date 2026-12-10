@@ -4,101 +4,109 @@
 # parallel, mcmc, hawkes, geometry (see _data/areas.yml).
 # Optional `software` lists the packages a paper belongs with on the
 # Software page (ids from _data/software.yml).
+#
+# Preprint versions are given by identifier and are shown as a symbol
+# next to the paper, for published papers too:
+#   arxiv: "2306.15841"                      (the arXiv number)
+#   biorxiv: "10.1101/2025.08.10.669580"     (the bioRxiv DOI)
+#   medrxiv: "10.64898/2026.08.20.26360919"  (the medRxiv DOI)
+# A preprint needs no `venue` or `url`: its title links to the preprint.
+# When it is published, change `kind`, add `venue` and `url`, and keep
+# the identifier so the symbol stays.
+
+- kind: preprint
+  year: 2026
+  title: "Public Health Intelligence for Action: Lessons from the 2026 World Cup and a roadmap for the 2028 Games"
+  medrxiv: "10.64898/2026.12.06.26369805"
+  areas: [hawkes]
+  cite: "<b>Holbrook A</b>, Sinai C, Harrigan R, Halbrook M, Alperstein J, Nianogo R, Banerjee S, Nadeau K, Katz R, Rimoin A. Public Health Intelligence for Action: Lessons from the 2026 World Cup and a roadmap for the 2028 Games, (2026+)."
 
 - kind: preprint
   year: 2026
   title: "Synthetic spatiotemporal Covid-19 data replicates generated via the USPopulationSampler R package"
-  venue: "medRxiv preprint"
-  url: "https://doi.org/10.64898/2026.08.20.26360919"
+  medrxiv: "10.64898/2026.08.20.26360919"
   areas: [hawkes]
   software: [uspopulationsampler]
-  cite: "<b>Yean R</b>, <b>Zhang J</b>, <b>Holbrook A</b>. Synthetic spatiotemporal Covid-19 data replicates generated via the USPopulationSampler R package, <i><a href=\"https://doi.org/10.64898/2026.08.20.26360919\" target=\"_blank\">medRxiv preprint</a></i>, (2026+): submitted to Scientific Data."
+  cite: "<b>Yean R</b>, <b>Zhang J</b>, <b>Holbrook A</b>. Synthetic spatiotemporal Covid-19 data replicates generated via the USPopulationSampler R package, (2026+): submitted to Scientific Data."
 
 - kind: preprint
   year: 2026
   title: "Stable matrix parametrizations and structured adjoints for Ornstein-Uhlenbeck processes"
-  venue: "arXiv preprint"
-  url: "https://arxiv.org/abs/2608.16401"
+  arxiv: "2608.16401"
   areas: [phylo]
-  cite: "Monti F, <b>Holbrook A</b>, Glatt-Holtz N, Suchard M. Stable matrix parametrizations and structured adjoints for Ornstein-Uhlenbeck processes, <i><a href=\"https://arxiv.org/abs/2608.16401\" target=\"_blank\">arXiv preprint</a></i>, (2026+): submitted to JASA."
+  cite: "Monti F, <b>Holbrook A</b>, Glatt-Holtz N, Suchard M. Stable matrix parametrizations and structured adjoints for Ornstein-Uhlenbeck processes, (2026+): submitted to JASA."
 
 - kind: preprint
   year: 2026
   title: "Mad props: parallelism in MCMC through the lens of the infinite proposal limit"
-  venue: "arXiv preprint"
-  url: "https://arxiv.org/abs/2605.21899"
+  arxiv: "2605.21899"
   areas: [parallel, mcmc]
-  cite: "Glatt-Holtz N, <b>Holbrook A</b>, Krometis J, Mondaini C. Mad props: parallelism in MCMC through the lens of the infinite proposal limit, <i><a href=\"https://arxiv.org/abs/2605.21899\" target=\"_blank\">arXiv preprint</a></i>, (2026+): submitted to Transactions of Mathematics and its Applications."
+  cite: "Glatt-Holtz N, <b>Holbrook A</b>, Krometis J, Mondaini C. Mad props: parallelism in MCMC through the lens of the infinite proposal limit, (2026+): submitted to Transactions of Mathematics and its Applications."
 
 - kind: preprint
   year: 2026
   title: "Fast approximate Bayesian multidimensional scaling with consistency guarantees"
-  venue: "arXiv preprint"
-  url: "https://arxiv.org/abs/2605.30687"
+  arxiv: "2605.30687"
   areas: [scalable]
-  cite: "<b>Sheth A</b>, Smith A, <b>Holbrook A</b>. Fast approximate Bayesian multidimensional scaling with consistency guarantees, <i><a href=\"https://arxiv.org/abs/2605.30687\" target=\"_blank\">arXiv preprint</a></i>, (2026+): submitted to TMLR."
+  cite: "<b>Sheth A</b>, Smith A, <b>Holbrook A</b>. Fast approximate Bayesian multidimensional scaling with consistency guarantees, (2026+): submitted to TMLR."
 
 - kind: preprint
   year: 2026
   title: "Multiproposal elliptical slice sampling"
-  venue: "arXiv preprint"
-  url: "https://arxiv.org/abs/2602.22358"
+  arxiv: "2602.22358"
   areas: [parallel, mcmc]
-  cite: "<b>Senn G</b>, Glatt-Holtz N, Carigi J, <b>Holbrook A</b>, Tjelmeland H. Multiproposal elliptical slice sampling, <i><a href=\"https://arxiv.org/abs/2602.22358\" target=\"_blank\">arXiv preprint</a></i>, (2026+): working paper."
+  cite: "<b>Senn G</b>, Glatt-Holtz N, Carigi G, <b>Holbrook A</b>, Tjelmeland H. Multiproposal elliptical slice sampling, (2026+): working paper."
 
 - kind: preprint
   year: 2026
   title: "Bayesian semi-blind deconvolution at scale"
-  venue: "arXiv preprint"
-  url: "https://arxiv.org/abs/2601.09677"
+  arxiv: "2601.09677"
   areas: [scalable]
-  cite: "<b>Senn G</b>, Tjelmeland H, Glatt-Holtz N, Walker M, <b>Holbrook A</b>. Bayesian semi-blind deconvolution at scale, <i><a href=\"https://arxiv.org/abs/2601.09677\" target=\"_blank\">arXiv preprint</a></i>, (2026+): submitted to JCGS."
+  cite: "<b>Senn G</b>, Tjelmeland H, Glatt-Holtz N, Walker M, <b>Holbrook A</b>. Bayesian semi-blind deconvolution at scale, (2026+): submitted to JCGS."
 
 - kind: preprint
   year: 2025
   title: "Tau drives cell specific functional isolation of the hippocampal formation"
-  venue: "bioRxiv preprint"
-  url: "https://doi.org/10.1101/2025.08.10.669580"
+  biorxiv: "10.1101/2025.08.10.669580"
   areas: [neuro]
-  cite: "Zwang T, <b>Zhang J</b>, Gelb-Bicknell R, Wolf N, Chanchykov V, Zhu H, Agastra E, Devine A, <b>O'Dell R</b>, <b>Holbrook A</b>, Bennett R, Hyman B. Tau drives cell specific functional isolation of the hippocampal formation, <i><a href=\"https://doi.org/10.1101/2025.08.10.669580\" target=\"_blank\">bioRxiv preprint</a></i>, (2025+): submitted to Science."
+  cite: "Zwang T, <b>Zhang J</b>, Gelb-Bicknell R, Wolf N, Chanchykov V, Zhu H, Agastra E, Devine A, <b>O'Dell R</b>, <b>Holbrook A</b>, Bennett R, Hyman B. Tau drives cell specific functional isolation of the hippocampal formation, (2025+): submitted to Science."
 
 - kind: preprint
   year: 2024
   title: "Scaling Hawkes processes to one million COVID-19 cases"
-  venue: "arXiv preprint"
-  url: "https://arxiv.org/abs/2407.11349"
+  arxiv: "2407.11349"
   areas: [scalable, hawkes]
-  cite: "Ko S, Suchard M, <b>Holbrook A</b>. Scaling Hawkes processes to one million COVID-19 cases, <i><a href=\"https://arxiv.org/abs/2407.11349\" target=\"_blank\">arXiv preprint</a></i>, (2024+): working paper."
+  cite: "Ko S, Suchard M, <b>Holbrook A</b>. Scaling Hawkes processes to one million COVID-19 cases, (2024+): working paper."
 
 - kind: preprint
   year: 2023
   title: "The evolutionary history of hepaciviruses"
-  venue: "bioRxiv preprint"
-  url: "https://doi.org/10.1101/2023.06.30.547218"
+  biorxiv: "10.1101/2023.06.30.547218"
   areas: [phylo]
-  cite: "Li Y, Ghafari M, <b>Holbrook A</b>, Boonen I, Amor N, Catalano S, Webster J, et al. The evolutionary history of hepaciviruses, <i><a href=\"https://doi.org/10.1101/2023.06.30.547218\" target=\"_blank\">bioRxiv preprint</a></i>, (2023+): working paper."
+  cite: "Li Y, Ghafari M, <b>Holbrook A</b>, Boonen I, Amor N, Catalano S, Webster J, et al. The evolutionary history of hepaciviruses, (2023+): working paper."
 
 - kind: chapter
   year: 2026
   title: "Sacred and profane: from the involutive theory of MCMC to helpful Hamiltonian hacks"
   venue: "Handbook of Markov Chain Monte Carlo, 2nd ed."
-  url: "http://arxiv.org/abs/2410.17398"
+  arxiv: "2410.17398"
   areas: [mcmc]
-  cite: "Glatt-Holtz N, <b>Holbrook A</b>, Krometis J, Mondaini C, <b>Sheth A</b>. \"Sacred and profane: from the involutive theory of MCMC to helpful Hamiltonian hacks.\" In Craiu, R.V., Vats, D., Jones, G.L., Brooks, S., Gelman, A., Meng, X.L. (eds.). Handbook of Markov Chain Monte Carlo, Second Edition, (2026): Routledge. <i><a href=\"http://arxiv.org/abs/2410.17398\" target=\"_blank\">arXiv preprint</a></i>"
+  cite: "Glatt-Holtz N, <b>Holbrook A</b>, Krometis J, Mondaini C, <b>Sheth A</b>. \"Sacred and profane: from the involutive theory of MCMC to helpful Hamiltonian hacks.\" In Craiu, R.V., Vats, D., Jones, G.L., Brooks, S., Gelman, A., Meng, X.L. (eds.). Handbook of Markov Chain Monte Carlo, Second Edition, (2026): Routledge."
 
 - kind: chapter
   year: 2026
   title: "Scaling Hawkes processes"
   venue: "Gun Violence: The Statistical Issues"
-  url: "http://arxiv.org/abs/2607.16081"
+  arxiv: "2607.16081"
   areas: [scalable, hawkes]
-  cite: "Ko S, <b>Zhang J</b>, <b>Holbrook A</b>. “Scaling Hawkes Processes.” In Loeffler, C., Rosenberger, J.L., and Xue, L. (eds.). Gun Violence: The Statistical Issues, (2026): Routledge. <i><a href=\"http://arxiv.org/abs/2607.16081\" target=\"_blank\">arXiv preprint</a></i>"
+  cite: "Ko S, <b>Zhang J</b>, <b>Holbrook A</b>. “Scaling Hawkes Processes.” In Loeffler, C., Rosenberger, J.L., and Xue, L. (eds.). Gun Violence: The Statistical Issues, (2026): Routledge."
 
 - kind: chapter
   year: 2022
   title: "Computational statistics and data science in the twenty-first century"
   venue: "Computational Statistics in Data Science"
   url: "https://doi.org/10.1002/9781118445112.stat08324"
+  arxiv: "2204.05530"
   pdf: "/papers/21.pdf"
   areas: [scalable, parallel]
   cite: "<b>Holbrook A</b>, Nishimura A, Ji X, Suchard M. \"Computational statistics and data science in the twenty-first century.\" In Piegorsch, W.W., Levine, R.A., Zhang, H.H., and Lee, T.C.M. (eds.). Computational Statistics in Data Science, (2022): John Wiley & Sons. <b><a href=\"https://doi.org/10.1002/9781118445112.stat08324\" target=\"_blank\"> DOI</a></b>, <b><a href=\"/papers/21.pdf\" target=\"_blank\"> PDF</a></b>"
@@ -108,6 +116,7 @@
   title: "Sparse Bayesian multidimensional scaling(s)"
   venue: "Computational Statistics"
   url: "https://doi.org/10.1007/s00180-025-01696-1"
+  arxiv: "2406.15573"
   pdf: "/papers/Sheth.pdf"
   areas: [scalable]
   cite: "<b>Sheth A</b>, Smith A, <b>Holbrook A</b>. Sparse Bayesian multidimensional scaling(s), <i><a href=\"https://doi.org/10.1007/s00180-025-01696-1\" target=\"_blank\">Computational Statistics</a></i>, 41.12 (2026). <a href=\"/papers/Sheth.pdf\" target=\"_blank\"><b>PDF</b></a>"
@@ -127,6 +136,7 @@
   title: "Quantum speedups for multiproposal MCMC"
   venue: "Bayesian Analysis"
   url: "https://doi.org/10.1214/25-BA1546"
+  arxiv: "2312.01402"
   areas: [parallel, mcmc]
   cite: "Lin C, Chen K, Lemey P, Suchard M, <b>Holbrook A</b>, Hsieh M. Quantum speedups for multiproposal MCMC, <i><a href=\"https://doi.org/10.1214/25-BA1546\" target=\"_blank\">Bayesian Analysis</a></i>, (2025): in press."
 
@@ -135,6 +145,7 @@
   title: "Scalable generative modeling of weighted graphs"
   venue: "Transactions of Machine Learning Research"
   url: "https://openreview.net/forum?id=yWKkBOcD18"
+  arxiv: "2507.23111"
   areas: [scalable]
   cite: "<b>Williams R</b>, Nalisnick E, <b>Holbrook A</b>. Scalable generative modeling of weighted graphs, <i><a href=\"https://openreview.net/forum?id=yWKkBOcD18\" target=\"_blank\">Transactions of Machine Learning Research</a></i>, (2025)."
 
@@ -143,6 +154,7 @@
   title: "Embracing uncertainty in \"small data\" problems: estimating earthquakes from historical anecdotes"
   venue: "Journal of Geophysical Research: Machine Learning and Computation"
   url: "https://doi.org/10.1029/2025JH000667"
+  arxiv: "2106.07797"
   pdf: "/papers/tsunami.pdf"
   areas: []
   cite: "Glatt-Holtz N, Harris R, <b>Holbrook A</b>, Krometis J, Kurniawan Y, Ringer H, Whitehead J. Embracing uncertainty in \"small data\" problems: estimating earthquakes from historical anecdotes, <i><a href=\"https://doi.org/10.1029/2025JH000667\" target=\"_blank\">Journal of Geophysical Research: Machine Learning and Computation</a></i>, 2.3 (2025): e2025JH000667. <a href=\"/papers/tsunami.pdf\" target=\"_blank\"><b>PDF</b></a>"
@@ -152,6 +164,7 @@
   title: "On the surprising effectiveness of a simple matrix exponential derivative approximation, with application to global SARS-CoV-2"
   venue: "Proceedings of the National Academy of Sciences"
   url: "https://doi.org/10.1073/pnas.2318989121"
+  arxiv: "2306.15841"
   pdf: "/papers/pnas.pdf"
   areas: [phylo, scalable]
   cite: "Didier G, Glatt-Holtz N, <b>Holbrook A</b>, Magee A, Suchard M. On the surprising effectiveness of a simple matrix exponential derivative approximation, with application to global SARS-CoV-2, <i><a href=\"https://doi.org/10.1073/pnas.2318989121\" target=\"_blank\">Proceedings of the National Academy of Sciences</a></i>, 121.3 (2024): e2318989121. <a href=\"/papers/pnas.pdf\" target=\"_blank\"><b>PDF</b></a>"
@@ -161,6 +174,7 @@
   title: "A spatially varying hierarchical random effects model for longitudinal macular structural data in glaucoma patients"
   venue: "Annals of Applied Statistics"
   url: "http://dx.doi.org/10.1214/24-AOAS1944"
+  arxiv: "2303.09018"
   pdf: "/papers/ericasu.pdf"
   areas: [neuro]
   cite: "<b>Su E</b>, Weiss R, Nouri-Mahdavi K, <b>Holbrook A</b>. A spatially varying hierarchical random effects model for longitudinal macular structural data in glaucoma patients, <i><a href=\"http://dx.doi.org/10.1214/24-AOAS1944\" target=\"_blank\">Annals of Applied Statistics</a></i>, 18.4 (2024): 3444-3466. <a href=\"/papers/ericasu.pdf\" target=\"_blank\"><b>PDF</b></a>"
@@ -170,6 +184,7 @@
   title: "Parallel MCMC algorithms: theoretical foundations, algorithm design, case studies"
   venue: "Transactions of Mathematics and its Applications"
   url: "https://doi.org/10.1093/imatrm/tnae004"
+  arxiv: "2209.04750"
   pdf: "/papers/pmcmc.pdf"
   areas: [parallel, mcmc]
   cite: "Glatt-Holtz N, <b>Holbrook A</b>, Krometis J, Mondaini C. Parallel MCMC algorithms: theoretical foundations, algorithm design, case studies, <i><a href=\"https://doi.org/10.1093/imatrm/tnae004\" target=\"_blank\">Transactions of Mathematics and its Applications</a></i>, 8.2 (2024). <a href=\"/papers/pmcmc.pdf\" target=\"_blank\"><b>PDF</b></a>"
@@ -179,6 +194,7 @@
   title: "Random-effects substitution models for phylogenetics via scalable gradient approximations"
   venue: "Systematic Biology"
   url: "https://doi.org/10.1093/sysbio/syae019"
+  arxiv: "2303.13642"
   pdf: "/papers/syae019-2.pdf"
   areas: [phylo, scalable]
   software: [beast]
@@ -199,6 +215,7 @@
   title: "A quantum parallel Markov chain Monte Carlo"
   venue: "Journal of Computational and Graphical Statistics"
   url: "https://doi.org/10.1080/10618600.2023.2195890"
+  arxiv: "2112.00212"
   pdf: "/papers/qpmcmc.pdf"
   areas: [parallel, mcmc]
   cite: "<b>Holbrook A</b>. A quantum parallel Markov chain Monte Carlo, <i><a href=\"https://doi.org/10.1080/10618600.2023.2195890\" target=\"_blank\">Journal of Computational and Graphical Statistics</a></i>, 32.4 (2023): 1402-1415. <a href=\"/papers/qpmcmc.pdf\" target=\"_blank\"><b>PDF</b></a>"
@@ -208,6 +225,7 @@
   title: "Accelerating Bayesian inference of dependency between mixed-type biological traits"
   venue: "PLOS Computational Biology"
   url: "https://doi.org/10.1371/journal.pcbi.1011419"
+  arxiv: "2201.07291"
   pdf: "/papers/journal.pcbi.1011419.pdf"
   areas: [phylo, scalable]
   software: [beast]
@@ -218,6 +236,7 @@
   title: "Generating MCMC proposals by randomly rotating the regular simplex"
   venue: "Journal of Multivariate Analysis"
   url: "https://doi.org/10.1016/j.jmva.2022.105106"
+  arxiv: "2110.06445"
   pdf: "/papers/simpl.pdf"
   areas: [parallel, mcmc]
   cite: "<b>Holbrook A</b>. Generating MCMC proposals by randomly rotating the regular simplex, <i><a href=\"https://doi.org/10.1016/j.jmva.2022.105106\" target=\"_blank\">Journal of Multivariate Analysis</a></i>, 194 (2023): 105106. <a href=\"/papers/simpl.pdf\" target=\"_blank\"><b>PDF</b></a>"
@@ -227,6 +246,7 @@
   title: "Principled, practical, flexible, fast: a new approach to phylogenetic factor analysis"
   venue: "Methods in Ecology and Evolution"
   url: "https://doi.org/10.1111/2041-210X.13920"
+  arxiv: "2107.01246"
   pdf: "/papers/ppff.pdf"
   areas: [phylo]
   software: [beast]
@@ -237,6 +257,7 @@
   title: "From viral evolution to spatial contagion: a biologically modulated Hawkes model"
   venue: "Bioinformatics"
   url: "https://doi.org/10.1093/bioinformatics/btac027"
+  arxiv: "2103.03348"
   pdf: "/papers/phyloHawkes.pdf"
   areas: [phylo, hawkes]
   software: [hphawkes]
@@ -247,6 +268,7 @@
   title: "Bayesian mitigation of spatial coarsening for a Hawkes model applied to gunfire, wildfire and viral contagion"
   venue: "Annals of Applied Statistics"
   url: "http://dx.doi.org/10.1214/21-AOAS1517"
+  arxiv: "2010.02994"
   pdf: "/papers/spatialCoarsening.pdf"
   areas: [hawkes]
   software: [hphawkes, massivemds]
@@ -267,6 +289,7 @@
   title: "Scalable Bayesian inference for self-excitatory stochastic processes applied to big American gunfire data"
   venue: "Statistics and Computing"
   url: "https://doi.org/10.1007/s11222-020-09980-4"
+  arxiv: "2005.10123"
   pdf: "/papers/DCGunfire.pdf"
   areas: [scalable, parallel, hawkes]
   software: [hphawkes, rcppxsimd]
@@ -277,6 +300,7 @@
   title: "Massive parallelization boosts big Bayesian multidimensional scaling"
   venue: "Journal of Computational and Graphical Statistics"
   url: "https://doi.org/10.1080/10618600.2020.1754226"
+  arxiv: "1905.04582"
   pdf: "/papers/massive.pdf"
   areas: [phylo, scalable, parallel]
   software: [massivemds, rcppxsimd]
@@ -297,6 +321,7 @@
   title: "Gradients <i>do</i> grow on trees: a linear-time O(N)-dimensional gradient for statistical phylogenetics"
   venue: "Molecular Biology and Evolution"
   url: "https://doi.org/10.1093/molbev/msaa130"
+  arxiv: "1905.12146"
   pdf: "/papers/msaa130.pdf"
   areas: [phylo, scalable]
   software: [beast]
@@ -307,6 +332,7 @@
   title: "Nonparametric Fisher geometry with application to density estimation"
   venue: "Proceedings of the 36th Conference on Uncertainty in Artificial Intelligence (UAI)"
   url: "http://proceedings.mlr.press/v124/holbrook20a.html"
+  arxiv: "1707.03117"
   pdf: "http://www.auai.org/uai2020/proceedings/58_main_paper.pdf"
   areas: [geometry]
   cite: "Shahbaba B, Lan S, Streets J, <b>Holbrook A</b>. Nonparametric Fisher geometry with application to density estimation, <i><a href=\"http://proceedings.mlr.press/v124/holbrook20a.html\" target=\"_blank\">Proceedings of the 36th Conference on Uncertainty in Artificial Intelligence (UAI)</a></i>, in PMLR 124 (2020): 101-110. <a href=\"http://www.auai.org/uai2020/proceedings/58_main_paper.pdf\" target=\"_blank\"><b>PDF</b></a>"
@@ -316,6 +342,7 @@
   title: "Estimating prediction error for complex samples"
   venue: "Canadian Journal of Statistics"
   url: "https://doi.org/10.1002/cjs.11527"
+  arxiv: "1711.04877"
   pdf: "/papers/HTE.pdf"
   areas: []
   cite: "<b>Holbrook A</b>, Lumley T, Gillen D. Estimating prediction error for complex samples, <i><a href=\"https://doi.org/10.1002/cjs.11527\" target=\"_blank\">Canadian Journal of Statistics</a></i>, 48.2 (2020): 204-221. <a href=\"/papers/HTE.pdf\" target=\"_blank\"><b>PDF</b></a>"
@@ -325,6 +352,7 @@
   title: "Flexible Bayesian Dynamic Modeling of Correlation and Covariance Matrices"
   venue: "Bayesian Analysis"
   url: "https://projecteuclid.org/euclid.ba/1572858051"
+  arxiv: "1711.02869"
   pdf: "/papers/Lan.pdf"
   areas: [neuro, mcmc, geometry]
   cite: "Lan S, <b>Holbrook A</b>, Elias G, Fortin N, Ombao H, Shahbaba B. Flexible Bayesian Dynamic Modeling of Correlation and Covariance Matrices, <i><a href=\"https://projecteuclid.org/euclid.ba/1572858051\" target=\"_blank\">Bayesian Analysis</a></i>, 15.4 (2020): 1199-1228. <a href=\"/papers/Lan.pdf\" target=\"_blank\"><b>PDF</b></a>"
@@ -344,6 +372,7 @@
   title: "Neural network gradient Hamiltonian Monte Carlo"
   venue: "Computational Statistics"
   url: "https://link.springer.com/article/10.1007/s00180-018-00861-z"
+  arxiv: "1711.05307"
   pdf: "/papers/Li.pdf"
   areas: [scalable, mcmc]
   cite: "Li L, <b>Holbrook A</b>, Shahbaba B, Baldi P. Neural network gradient Hamiltonian Monte Carlo, <i><a href=\"https://link.springer.com/article/10.1007/s00180-018-00861-z\" target=\"_blank\">Computational Statistics</a></i>, 34.1 (2019): 281-299. <a href=\"/papers/Li.pdf\" target=\"_blank\"><b>PDF</b></a>"
@@ -353,6 +382,7 @@
   title: "Differentiating the pseudo determinant"
   venue: "Linear Algebra and its Applications"
   url: "https://doi.org/10.1016/j.laa.2018.03.018"
+  arxiv: "1802.04878"
   pdf: "/papers/pseudo.pdf"
   areas: [geometry]
   cite: "<b>Holbrook A</b>. Differentiating the pseudo determinant, <i><a href=\"https://doi.org/10.1016/j.laa.2018.03.018\" target=\"_blank\">Linear Algebra and its Applications</a></i>, 548 (2018): 293-304. <a href=\"/papers/pseudo.pdf\" target=\"_blank\"><b>PDF</b></a>"
@@ -362,6 +392,7 @@
   title: "Geodesic Lagrangian Monte Carlo over the space of positive definite matrices: with application to Bayesian spectral density estimation"
   venue: "Journal of Statistical Computation and Simulation"
   url: "https://doi.org/10.1080/00949655.2017.1416470"
+  arxiv: "1612.08224"
   pdf: "/papers/PD.pdf"
   areas: [mcmc, geometry]
   cite: "<b>Holbrook A</b>, Lan S, Vandenberg-Rodes A, Shahbaba B. Geodesic Lagrangian Monte Carlo over the space of positive definite matrices: with application to Bayesian spectral density estimation, <i><a href=\"https://doi.org/10.1080/00949655.2017.1416470\" target=\"_blank\">Journal of Statistical Computation and Simulation</a></i>, 88.5 (2018): 982-1002. <a href=\"/papers/PD.pdf\" target=\"_blank\"><b>PDF</b></a>"
