@@ -5,7 +5,8 @@
 		<meta name="viewport" content="width=device-width, initial-scale=1">
 		<title>{{ page.title }}</title>
 		<meta name="description" content="Holbrook Lab: scalable Bayesian inference at UCLA Biostatistics.">
-		<link rel="stylesheet" type="text/css" href="/css/main.css">
+		{% comment %}The ?v= stamp changes with every build, so a browser never pairs new pages with a stylesheet it saved earlier.{% endcomment %}
+		<link rel="stylesheet" type="text/css" href="/css/main.css?v={{ site.time | date: '%Y%m%d%H%M%S' }}">
 		<link rel="stylesheet" href="/academicons/css/academicons.min.css">
 		<link rel="stylesheet" href="/font-awesome/css/font-awesome.min.css">
 	</head>

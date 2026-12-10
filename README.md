@@ -31,4 +31,9 @@ The Talks (`slides.html`) and Teaching (`teaching.html`) pages are kept but
 are not linked from the menu. To bring them back, add their links to the
 `<nav>` list in `_layouts/default.html`.
 
+The stylesheet link in `_layouts/default.html` carries a `?v=` stamp that
+changes with every build. It makes browsers fetch the current `css/main.css`
+whenever the pages change, instead of pairing new pages with a saved copy of
+the old styles. After an update, a normal reload shows the new version.
+
 Preview locally with `jekyll serve`.
