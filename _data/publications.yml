@@ -120,6 +120,15 @@
 
 - kind: article
   year: 2026
+  title: "Quantum speedups for multiproposal MCMC"
+  venue: "Bayesian Analysis"
+  url: "https://doi.org/10.1214/25-BA1546"
+  arxiv: "2312.01402"
+  areas: [parallel, mcmc]
+  cite: "Lin C, Chen K, Lemey P, Suchard M, <b>Holbrook A</b>, Hsieh M. Quantum speedups for multiproposal MCMC, <i><a href=\"https://doi.org/10.1214/25-BA1546\" target=\"_blank\">Bayesian Analysis</a></i>, 21.4 (2026): 1801-1828."
+
+- kind: article
+  year: 2026
   title: "Sparse Bayesian multidimensional scaling(s)"
   venue: "Computational Statistics"
   url: "https://doi.org/10.1007/s00180-025-01696-1"
@@ -137,15 +146,6 @@
   areas: [phylo]
   software: [beast]
   cite: "Baele G, Ji X, Hassler G, McCrone J, Shao Y, Zhang Z, <b>Holbrook A</b>, Lemey P, Drummond A, Rambaut A, Suchard M. BEAST X for Bayesian phylogenetic, phylogeographic and phylodynamic inference, <i><a href=\"https://www.nature.com/articles/s41592-025-02751-x\" target=\"_blank\">Nature Methods</a></i>, 22 (2025): 1653–1656. <a href=\"/papers/natmeth.pdf\" target=\"_blank\"><b>PDF</b></a>"
-
-- kind: article
-  year: 2025
-  title: "Quantum speedups for multiproposal MCMC"
-  venue: "Bayesian Analysis"
-  url: "https://doi.org/10.1214/25-BA1546"
-  arxiv: "2312.01402"
-  areas: [parallel, mcmc]
-  cite: "Lin C, Chen K, Lemey P, Suchard M, <b>Holbrook A</b>, Hsieh M. Quantum speedups for multiproposal MCMC, <i><a href=\"https://doi.org/10.1214/25-BA1546\" target=\"_blank\">Bayesian Analysis</a></i>, (2025): in press."
 
 - kind: article
   year: 2025
