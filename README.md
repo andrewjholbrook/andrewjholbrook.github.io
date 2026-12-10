@@ -6,19 +6,29 @@ Served by GitHub Pages at https://andrewjholbrook.github.io.
 
 | To change | Edit |
 |---|---|
-| Publications (complete list and research-area lists) | `_data/publications.yml` |
+| Publications (complete list, research-area lists, software cards) | `_data/publications.yml` |
 | Research areas: names, blurbs, illustrations | `_data/areas.yml` |
+| Research page introduction | `research.html` |
+| Software packages: names, descriptions, links | `_data/software.yml` |
 | Group members and alumni | `_data/group.yml` |
 | Home page text | `index.html` |
+| Funder logos on the home page | `_data/funders.yml` and `images/funders/` |
 | Navigation and footer | `_layouts/default.html` |
 | Icon row (Scholar, arXiv, ORCID, GitHub, ResearchGate, LinkedIn) | `_includes/icons.html` |
 | Colors and layout | `css/main.css` |
 
 To add a paper, add one entry to `_data/publications.yml` (newest first within
 its kind) and list its research areas under `areas`. It then appears in the
-complete list and in each of those areas automatically.
+complete list and in each of those areas automatically. To show it on a
+software card as well, add `software: [id]` with ids from `_data/software.yml`.
+
+Research illustrations are 900 by 600 pixel (3:2) images in `images/research/`.
 
 To add a headshot, put a square image in `images/group/` and add
 `photo: /images/group/name.jpg` to that person in `_data/group.yml`.
+
+The Talks (`slides.html`) and Teaching (`teaching.html`) pages are kept but
+are not linked from the menu. To bring them back, add their links to the
+`<nav>` list in `_layouts/default.html`.
 
 Preview locally with `jekyll serve`.

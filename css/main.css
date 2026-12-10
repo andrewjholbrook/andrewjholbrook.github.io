@@ -55,7 +55,7 @@ h1, h2, h3 {
 }
 h1 {
     font-size: 2em;
-    margin: 0 0 10px 0;
+    margin: 0 0 14px 0;
 }
 h2 {
     font-size: 1.35em;
@@ -77,10 +77,10 @@ img {
     height: auto;
 }
 
-.subtitle {
-    font-family: 'Helvetica', 'Arial', sans-serif;
-    color: #555;
-    margin-top: 0;
+.lead {
+    font-size: 1.16em;
+    line-height: 1.4;
+    color: #222;
 }
 
 .small {
@@ -88,65 +88,99 @@ img {
     color: #666;
 }
 
+/* Small sans-serif label, used above the funder logos and paper lists. */
+.label, .funders h2 {
+    font-family: 'Helvetica', 'Arial', sans-serif;
+    font-size: 0.68em;
+    font-weight: bold;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: #777;
+}
+
+/* ---------- Cards (Group, Research, Software) ---------- */
+
+.person, .package, .area, .funders ul {
+    background: white;
+    border: 1px solid #e0e0e0;
+}
+
 /* ---------- Home ---------- */
 
-.intro {
+.hero {
     display: flex;
     flex-wrap: wrap;
-    gap: 30px;
-    align-items: flex-start;
+    gap: 30px 44px;
+    align-items: center;
+    margin-top: 44px;
 }
-.intro figure {
-    flex: 0 0 300px;
+.hero figure {
+    flex: 1 1 300px;
+    max-width: 430px;
     margin: 0;
 }
-.intro figcaption {
-    font-size: 0.75em;
-    color: #666;
+.hero figure img {
+    display: block;
+    width: 100%;
+    background: white;
+    border: 1px solid #e0e0e0;
+    padding: 6px;
 }
-.intro .about {
-    flex: 1 1 360px;
+.hero figcaption {
+    font-size: 0.7em;
+    color: #777;
+    margin-top: 5px;
 }
-.title-block {
-    font-size: 1.05em;
+.hero-text {
+    flex: 1 1 340px;
+}
+.hero h1 {
+    font-size: 2.4em;
+    margin-bottom: 14px;
+}
+.hero .lead {
+    margin-bottom: 20px;
+}
+.hero .pi {
     margin-bottom: 16px;
 }
 
-.thumbs {
-    display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
-    gap: 16px;
+.funders {
+    margin-top: 64px;
 }
-.thumbs a {
-    display: block;
-    font-family: 'Helvetica', 'Arial', sans-serif;
-    font-size: 0.8em;
-    font-weight: bold;
-}
-.thumbs img {
-    display: block;
-    width: 100%;
-    height: 110px;
-    object-fit: contain;
-    background: white;
-    border: 1px solid #d5d5d5;
-    margin-bottom: 5px;
-}
-
-.name-strip {
+.funders h2 {
+    margin: 0 0 8px 0;
     padding: 0;
+    border: 0;
+}
+.funders ul {
     list-style: none;
+    margin: 0;
+    padding: 22px 30px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px 30px;
 }
-.name-strip li {
-    display: inline;
+.funders li {
+    display: flex;
 }
-.name-strip li:after {
-    content: " \00b7 ";
-    color: #999;
+.funders a {
+    display: block;
 }
-.name-strip li:last-child:after {
-    content: "";
+.funders img {
+    display: block;
+    width: auto;
+    max-width: none;
+    height: 44px;
 }
+/* Heights tuned so that the five logos carry similar visual weight. */
+.funders img.nih     { height: 44px; }
+.funders img.nsf     { height: 62px; }
+.funders img.curealz { height: 36px; }
+.funders img.kavli   { height: 46px; }
+.funders img.toffler { height: 42px; }
 
 /* ---------- Icons ---------- */
 
@@ -163,51 +197,119 @@ img {
 /* ---------- Research areas ---------- */
 
 .area-index {
-    padding-left: 20px;
+    list-style: none;
+    padding: 0;
+    margin: 22px 0 4px 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+.area-index a {
+    display: block;
+    font-family: 'Helvetica', 'Arial', sans-serif;
+    font-size: 0.74em;
+    font-weight: bold;
+    background: white;
+    border: 1px solid #d5d5d5;
+    padding: 5px 10px;
+}
+.area-index a:hover {
+    border-color: #4372AA;
+    text-decoration: none;
 }
 
 .area {
-    margin-bottom: 20px;
+    margin: 26px 0;
+    padding: 24px 26px 12px 26px;
 }
-.area-body {
+.area-head {
     display: flex;
     flex-wrap: wrap;
-    gap: 24px;
+    gap: 20px 28px;
     align-items: flex-start;
 }
 .area figure {
-    flex: 0 0 280px;
+    flex: 0 0 300px;
+    max-width: 100%;
     margin: 0;
 }
 .area figure img {
     display: block;
-    background: white;
-    border: 1px solid #d5d5d5;
-    padding: 4px;
+    width: 100%;
+    border: 1px solid #e0e0e0;
 }
 .area figcaption {
-    font-size: 0.72em;
-    color: #666;
-    margin-top: 4px;
+    font-size: 0.68em;
+    line-height: 1.35;
+    color: #777;
+    margin-top: 6px;
 }
 .area .area-text {
-    flex: 1 1 360px;
+    flex: 1 1 340px;
 }
-.area ul.papers {
-    padding-left: 18px;
-    margin: 0;
+.area h2 {
+    font-size: 1.3em;
+    margin: 0 0 10px 0;
+    padding: 0;
+    border: 0;
 }
-.area ul.papers li {
-    margin: 0 0 8px 0;
+
+.area .label {
+    margin-top: 20px;
 }
-.venue {
-    color: #555;
+
+/* Paper rows: year, title, venue, PDF. Used on Research and Software. */
+ul.papers {
+    list-style: none;
+    margin: 6px 0 0 0;
+    padding: 0;
+    font-size: 0.88em;
+    line-height: 1.35;
 }
-.links {
+ul.papers li {
+    display: flex;
+    gap: 14px;
+    padding: 8px 0;
+    border-top: 1px solid #ececec;
+}
+ul.papers .yr {
+    flex: 0 0 2.6em;
     font-family: 'Helvetica', 'Arial', sans-serif;
-    font-size: 0.8em;
-    white-space: nowrap;
+    font-size: 0.82em;
+    color: #888;
+    padding-top: 0.2em;
 }
+ul.papers .ref {
+    flex: 1 1 auto;
+    min-width: 0;
+}
+ul.papers a.title, ul.papers a.title:link, ul.papers a.title:visited {
+    color: #222;
+}
+ul.papers a.title:hover {
+    color: #4372AA;
+}
+ul.papers .venue {
+    font-style: italic;
+}
+ul.papers span.venue {
+    color: #666;
+}
+ul.papers a.pdf {
+    font-family: 'Helvetica', 'Arial', sans-serif;
+    font-size: 0.72em;
+    font-weight: bold;
+    border: 1px solid #c5d3e6;
+    padding: 0 5px;
+    margin-left: 2px;
+    white-space: nowrap;
+    vertical-align: 0.1em;
+}
+ul.papers a.pdf:hover {
+    border-color: #4372AA;
+    text-decoration: none;
+}
+
 .back-to-top {
     font-family: 'Helvetica', 'Arial', sans-serif;
     font-size: 0.8em;
@@ -215,6 +317,9 @@ img {
 
 /* ---------- Complete publication list ---------- */
 
+#publications {
+    margin-top: 50px;
+}
 ol.pubs, ul.pubs {
     padding-left: 30px;
 }
@@ -245,24 +350,22 @@ ol.pubs li, ul.pubs li {
     margin: 14px 0 6px 0;
 }
 
-/* ---------- Group ---------- */
+/* ---------- Group and Software cards ---------- */
 
-.people {
+.people, .software {
     display: grid;
     grid-template-columns: repeat(auto-fill, minmax(380px, 1fr));
     gap: 18px 30px;
 }
 .person {
-    background: white;
-    border: 1px solid #e0e0e0;
     padding: 12px 16px;
 }
-.person .name {
+.person .name, .package .name {
     font-family: 'Helvetica', 'Arial', sans-serif;
     font-weight: bold;
     font-size: 1.05em;
 }
-.person .role {
+.person .role, .package .role {
     color: #555;
     font-style: italic;
 }
@@ -278,11 +381,28 @@ ol.pubs li, ul.pubs li {
     display: block;
     clear: both;
 }
-.person .links {
-    white-space: normal;
+.links {
+    font-family: 'Helvetica', 'Arial', sans-serif;
+    font-size: 0.8em;
 }
 
-/* ---------- Simple lists (Software, Talks, Teaching) ---------- */
+.software {
+    margin-top: 24px;
+}
+.package {
+    padding: 16px 20px 8px 20px;
+}
+.package p {
+    margin: 8px 0;
+}
+.package .label {
+    margin-top: 16px;
+}
+.package ul.papers {
+    font-size: 0.82em;
+}
+
+/* ---------- Simple lists (Talks, Teaching) ---------- */
 
 #news {
     list-style: none;
@@ -312,10 +432,23 @@ footer .icons a {
     font-size: 1.8em;
 }
 
+@media (max-width: 860px) {
+    .funders ul { justify-content: center; gap: 26px 40px; }
+}
+
+@media (max-width: 720px) {
+    .hero { margin-top: 10px; }
+    .hero figure { flex-basis: 100%; max-width: 100%; }
+}
+
 @media (max-width: 600px) {
     html { font-size: 17px; }
     body { margin-top: 20px; }
-    .intro figure, .area figure { flex-basis: 100%; }
-    .people { grid-template-columns: 1fr; }
+    .hero h1 { font-size: 2em; }
+    .area { padding: 16px 16px 6px 16px; }
+    .area figure { flex-basis: 100%; }
+    .people, .software { grid-template-columns: 1fr; }
+    .funders { margin-top: 44px; }
+    .funders ul { padding: 20px 16px; }
     .pdfobject-container { height: 600px; }
 }

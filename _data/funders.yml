@@ -1,0 +1,28 @@
+# Funder logos shown on the home page, in this order.
+# Logo files live in /images/funders/. Display heights are set per logo in
+# css/main.css (.funders img.<id>) so that they carry similar visual weight.
+
+- id: nih
+  name: National Institutes of Health
+  url: "https://www.nih.gov/"
+  logo: /images/funders/nih.png
+
+- id: nsf
+  name: U.S. National Science Foundation
+  url: "https://www.nsf.gov/"
+  logo: /images/funders/nsf.png
+
+- id: curealz
+  name: Cure Alzheimer's Fund
+  url: "https://curealz.org/"
+  logo: /images/funders/curealz.png
+
+- id: kavli
+  name: The Kavli Foundation
+  url: "https://www.kavlifoundation.org/"
+  logo: /images/funders/kavli.svg
+
+- id: toffler
+  name: Karen Toffler Charitable Trust
+  url: "https://tofflertrust.org/"
+  logo: /images/funders/toffler.svg

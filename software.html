@@ -2,14 +2,30 @@
 layout: default
 title: Holbrook Lab | Software
 ---
+<h1>Software</h1>
 
+<p class="lead">
+	We release our methods as open-source software and contribute to the community
+	packages that our fields rely on.
+</p>
 
-<h1>Open-source software</h1>
-
-<ul id="news">
-      <li> <a href="https://github.com/suchard-group/hawkes" target="_blank">hpHawkes: high performance Hawkes process library</a> facilitates fast Bayesian inference for the Hawkes process through GPU, multi-core CPU, and SIMD vectorization powered implementations of an adaptive Metropolis-Hastings algorithm.
-      <li> <a href="https://github.com/suchard-group/MassiveMDS" target="_blank">MassiveMDS: massively parallel multidimensional scaling library</a> facilitates fast Bayesian MDS through GPU, multi-core CPU, and SIMD vectorization powered implementations of the Hamiltonian Monte Carlo algorithm. The package may be built either as a standalone library or as an R package relying on Rcpp.
-          GPU capabilities for either build require installation of OpenCL computing framework. 
-      <li> <a href="https://cran.r-project.org/web/packages/RcppXsimd/index.html" target="_blank">RcppXsimd: C++ Header-Only Library Files</a> provides modern, portable C++ wrappers for SIMD intrinsics and parallelized, optimized math implementations (SSE, AVX, NEON, AVX512). By placing this library in this package, we offer an efficient distribution system for <a href="https://github.com/QuantStack/xsimd" target="_blank">Xsimd</a> for R packages using CRAN.
-</ul>
-
+{% assign years = site.data.publications | map: "year" | uniq | sort | reverse %}
+<div class="software">
+	{% for s in site.data.software %}
+	<section class="package" id="{{ s.id }}">
+		<div class="name">{{ s.name }}</div>
+		<div class="role">{{ s.tagline }}</div>
+		<p>{{ s.description }}</p>
+		<div class="links">{% for l in s.links %}<a href="{{ l.url }}" target="_blank">{{ l.label }}</a>{% unless forloop.last %} &middot; {% endunless %}{% endfor %}</div>
+		{% assign n = 0 %}{% for p in site.data.publications %}{% if p.software contains s.id %}{% assign n = n | plus: 1 %}{% endif %}{% endfor %}
+		{% if n > 0 %}
+		<div class="label">{% if n == 1 %}Paper{% else %}Papers{% endif %}</div>
+		<ul class="papers">
+			{% for y in years %}{% for p in site.data.publications %}{% if p.year == y and p.software contains s.id %}
+			{% include paper-row.html p=p %}
+			{% endif %}{% endfor %}{% endfor %}
+		</ul>
+		{% endif %}
+	</section>
+	{% endfor %}
+</div>

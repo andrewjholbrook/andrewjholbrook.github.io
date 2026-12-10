@@ -2,6 +2,8 @@
 # in the complete list and in every research area listed under `areas`.
 # kinds: preprint, chapter, article. areas: phylo, neuro, scalable,
 # parallel, mcmc, hawkes, geometry (see _data/areas.yml).
+# Optional `software` lists the packages a paper belongs with on the
+# Software page (ids from _data/software.yml).
 
 - kind: preprint
   year: 2026
@@ -9,6 +11,7 @@
   venue: "medRxiv preprint"
   url: "https://doi.org/10.64898/2026.08.20.26360919"
   areas: [hawkes]
+  software: [uspopulationsampler]
   cite: "<b>Yean R</b>, <b>Zhang J</b>, <b>Holbrook A</b>. Synthetic spatiotemporal Covid-19 data replicates generated via the USPopulationSampler R package, <i><a href=\"https://doi.org/10.64898/2026.08.20.26360919\" target=\"_blank\">medRxiv preprint</a></i>, (2026+): submitted to Scientific Data."
 
 - kind: preprint
@@ -116,6 +119,7 @@
   url: "https://www.nature.com/articles/s41592-025-02751-x"
   pdf: "/papers/natmeth.pdf"
   areas: [phylo]
+  software: [beast]
   cite: "Baele G, Ji X, Hassler G, McCrone J, Shao Y, Zhang Z, <b>Holbrook A</b>, Lemey P, Drummond A, Rambaut A, Suchard M. BEAST X for Bayesian phylogenetic, phylogeographic and phylodynamic inference, <i><a href=\"https://www.nature.com/articles/s41592-025-02751-x\" target=\"_blank\">Nature Methods</a></i>, 22 (2025): 1653–1656. <a href=\"/papers/natmeth.pdf\" target=\"_blank\"><b>PDF</b></a>"
 
 - kind: article
@@ -177,6 +181,7 @@
   url: "https://doi.org/10.1093/sysbio/syae019"
   pdf: "/papers/syae019-2.pdf"
   areas: [phylo, scalable]
+  software: [beast]
   cite: "Magee A, <b>Holbrook A</b>, Pekar J, Caviedes-Solis I, Matsen F IV, Baele G, Wertheim J, Ji X, Lemey P, Suchard M. Random-effects substitution models for phylogenetics via scalable gradient approximations, <i><a href=\"https://doi.org/10.1093/sysbio/syae019\" target=\"_blank\">Systematic Biology</a></i>, 73.3 (2024): 562–578. <a href=\"/papers/syae019-2.pdf\" target=\"_blank\"><b>PDF</b></a>"
 
 - kind: article
@@ -186,6 +191,7 @@
   url: "https://doi.org/10.1038/s41598-024-59440-6"
   pdf: "/papers/ANTsUKB.pdf"
   areas: [neuro]
+  software: [antsx]
   cite: "Tustison N, Yassa M, Rizvi B, Cook P, <b>Holbrook A</b>, Sathishkumar M, Tustison M, Gee J, Stone J, Avants B. ANTsX neuroimaging-derived structural phenotypes of UK Biobank, <i><a href=\"https://doi.org/10.1038/s41598-024-59440-6\" target=\"_blank\">Scientific Reports</a></i>, 14.8848 (2024). <a href=\"/papers/ANTsUKB.pdf\" target=\"_blank\"><b>PDF</b></a>"
 
 - kind: article
@@ -204,6 +210,7 @@
   url: "https://doi.org/10.1371/journal.pcbi.1011419"
   pdf: "/papers/journal.pcbi.1011419.pdf"
   areas: [phylo, scalable]
+  software: [beast]
   cite: "Zhang Z, Nishimura A, Trovão S, Cherry J, <b>Holbrook A</b>, Ji X, Lemey P, Suchard M. Accelerating Bayesian inference of dependency between mixed-type biological traits, <i><a href=\"https://doi.org/10.1371/journal.pcbi.1011419\" target=\"_blank\">PLOS Computational Biology</a></i>, 19.8 (2023): e1011419. <a href=\"/papers/journal.pcbi.1011419.pdf\" target=\"_blank\"><b>PDF</b></a>"
 
 - kind: article
@@ -222,6 +229,7 @@
   url: "https://doi.org/10.1111/2041-210X.13920"
   pdf: "/papers/ppff.pdf"
   areas: [phylo]
+  software: [beast]
   cite: "Hassler G, Gallone B, Aristide L, Allen W, Tolkoff M, <b>Holbrook A</b>, Baele G, Lemey P, Suchard M. Principled, practical, flexible, fast: a new approach to phylogenetic factor analysis, <i><a href=\"https://doi.org/10.1111/2041-210X.13920\" target=\"_blank\">Methods in Ecology and Evolution</a></i>, 13 (2022): 2181-2197. <a href=\"/papers/ppff.pdf\" target=\"_blank\"><b>PDF</b></a>"
 
 - kind: article
@@ -231,6 +239,7 @@
   url: "https://doi.org/10.1093/bioinformatics/btac027"
   pdf: "/papers/phyloHawkes.pdf"
   areas: [phylo, hawkes]
+  software: [hphawkes]
   cite: "<b>Holbrook A</b>, Ji X, Suchard M. From viral evolution to spatial contagion: a biologically modulated Hawkes model, <i><a href=\"https://doi.org/10.1093/bioinformatics/btac027\" target=\"_blank\">Bioinformatics</a></i>, 38.7 (2022): 1846-1856. <a href=\"/papers/phyloHawkes.pdf\" target=\"_blank\"><b>PDF</b></a>"
 
 - kind: article
@@ -240,6 +249,7 @@
   url: "http://dx.doi.org/10.1214/21-AOAS1517"
   pdf: "/papers/spatialCoarsening.pdf"
   areas: [hawkes]
+  software: [hphawkes, massivemds]
   cite: "<b>Holbrook A</b>, Ji X, Suchard M. Bayesian mitigation of spatial coarsening for a Hawkes model applied to gunfire, wildfire and viral contagion, <i><a href=\"http://dx.doi.org/10.1214/21-AOAS1517\" target=\"_blank\">Annals of Applied Statistics</a></i>, 16.1 (2022): 573-595. <a href=\"/papers/spatialCoarsening.pdf\" target=\"_blank\"><b>PDF</b></a>"
 
 - kind: article
@@ -249,6 +259,7 @@
   url: "https://doi.org/10.1038/s41598-021-87564-6"
   pdf: "/papers/ANTsX.pdf"
   areas: [neuro]
+  software: [antsx]
   cite: "Tustison N, Cook P, <b>Holbrook A</b>, et al. ANTsX: A dynamic ecosystem for quantitative biological and medical imaging, <i><a href=\"https://doi.org/10.1038/s41598-021-87564-6\" target=\"_blank\">Scientific Reports</a></i>, 11.9068 (2021). <a href=\"/papers/ANTsX.pdf\" target=\"_blank\"><b>PDF</b></a>"
 
 - kind: article
@@ -258,6 +269,7 @@
   url: "https://doi.org/10.1007/s11222-020-09980-4"
   pdf: "/papers/DCGunfire.pdf"
   areas: [scalable, parallel, hawkes]
+  software: [hphawkes, rcppxsimd]
   cite: "<b>Holbrook A</b>, Loeffler C, Flaxman S, Suchard M. Scalable Bayesian inference for self-excitatory stochastic processes applied to big American gunfire data, <i><a href=\"https://doi.org/10.1007/s11222-020-09980-4\" target=\"_blank\">Statistics and Computing</a></i>, 31.4 (2021). <a href=\"/papers/DCGunfire.pdf\" target=\"_blank\"><b>PDF</b></a>"
 
 - kind: article
@@ -267,6 +279,7 @@
   url: "https://doi.org/10.1080/10618600.2020.1754226"
   pdf: "/papers/massive.pdf"
   areas: [phylo, scalable, parallel]
+  software: [massivemds, rcppxsimd]
   cite: "<b>Holbrook A</b>, Lemey P, Baele G, Dellicour S, Brockmann D, Rambaut A, Suchard M. Massive parallelization boosts big Bayesian multidimensional scaling, <i><a href=\"https://doi.org/10.1080/10618600.2020.1754226\" target=\"_blank\">Journal of Computational and Graphical Statistics</a></i>, 30.1 (2021): 11-24. <a href=\"/papers/massive.pdf\" target=\"_blank\"><b>PDF</b></a>"
 
 - kind: article
@@ -276,6 +289,7 @@
   url: "https://alz-journals.onlinelibrary.wiley.com/doi/full/10.1002/dad2.12068"
   pdf: "/papers/dad2.12068.pdf"
   areas: [neuro]
+  software: [antsx]
   cite: "<b>Holbrook A</b>, Tustison N, Marquez F, Roberts J, Yassa M, Gillen D. Anterolateral entorhinal cortex thickness as a new biomarker for early detection of Alzheimer’s disease, <i><a href=\"https://alz-journals.onlinelibrary.wiley.com/doi/full/10.1002/dad2.12068\" target=\"_blank\">Alzheimer's & Dementia: Diagnosis, Assessment & Disease Monitoring</a></i>, 12.1 (2020). <a href=\"/papers/dad2.12068.pdf\" target=\"_blank\"><b>PDF</b></a>"
 
 - kind: article
@@ -285,6 +299,7 @@
   url: "https://doi.org/10.1093/molbev/msaa130"
   pdf: "/papers/msaa130.pdf"
   areas: [phylo, scalable]
+  software: [beast]
   cite: "Ji X, Zhang Z, <b>Holbrook A</b>, Nishimura A, Baele G, Rambaut A, Lemey P, Suchard M. Gradients <i>do</i> grow on trees: a linear-time O(N)-dimensional gradient for statistical phylogenetics, <i><a href=\"https://doi.org/10.1093/molbev/msaa130\" target=\"_blank\">Molecular Biology and Evolution</a></i>, 37.10 (2020): 3047–3060. <a href=\"/papers/msaa130.pdf\" target=\"_blank\"><b>PDF</b></a>"
 
 - kind: article
@@ -321,6 +336,7 @@
   url: "https://content.iospress.com/articles/journal-of-alzheimers-disease/jad190283"
   pdf: "/papers/tustison.pdf"
   areas: [neuro]
+  software: [antsx]
   cite: "Tustison N, <b>Holbrook A</b>, Avants B, Roberts J, Cook P, Reagh Z, Stone J, Gillen D, Yassa M. Longitudinal mapping of cortical thickness measurements: an Alzheimer’s Disease Neuroimaging Initiative-based evaluation study, <i><a href=\"https://content.iospress.com/articles/journal-of-alzheimers-disease/jad190283\" target=\"_blank\">Journal of Alzheimer's Disease</a></i>, 71.1 (2019): 165-183. <a href=\"/papers/tustison.pdf\" target=\"_blank\"><b>PDF</b></a>"
 
 - kind: article
