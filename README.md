@@ -22,6 +22,13 @@ its kind) and list its research areas under `areas`. It then appears in the
 complete list and in each of those areas automatically. To show it on a
 software card as well, add `software: [id]` with ids from `_data/software.yml`.
 
+A preprint version is given by its identifier and shows as a symbol next to
+the paper, for published papers too: `arxiv: "2306.15841"` for arXiv, or
+`biorxiv:` / `medrxiv:` with the DOI. medRxiv has no symbol in the icon set,
+so it shows as a small "medRxiv" tag. A preprint needs no `venue` or `url`,
+because its title links to the preprint. When it is published, change its
+`kind`, add `venue` and `url`, and keep the identifier so the symbol stays.
+
 Research illustrations are 900 by 600 pixel (3:2) images in `images/research/`.
 
 To add a headshot, put a square image in `images/group/` and add

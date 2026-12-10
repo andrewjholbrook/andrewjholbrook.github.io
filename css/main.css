@@ -258,7 +258,8 @@ img {
     margin-top: 20px;
 }
 
-/* Paper rows: year, title, venue, PDF. Used on Research and Software. */
+/* Paper rows: year, title, venue, PDF, preprint symbols.
+   Used on Research and Software. */
 ul.papers {
     list-style: none;
     margin: 6px 0 0 0;
@@ -295,7 +296,11 @@ ul.papers .venue {
 ul.papers span.venue {
     color: #666;
 }
-ul.papers a.pdf {
+
+/* Links that follow a paper, in the rows above and in the complete list.
+   .chip is a small text tag (PDF, medRxiv); .preprint is the arXiv or
+   bioRxiv symbol. */
+a.chip {
     font-family: 'Helvetica', 'Arial', sans-serif;
     font-size: 0.72em;
     font-weight: bold;
@@ -305,8 +310,25 @@ ul.papers a.pdf {
     white-space: nowrap;
     vertical-align: 0.1em;
 }
-ul.papers a.pdf:hover {
+a.chip:hover {
     border-color: #4372AA;
+    text-decoration: none;
+}
+/* The symbol is set as a plain glyph with no line height of its own, so
+   that it stays on the line with the text before it and never changes the
+   spacing of the lines. */
+a.preprint {
+    font-size: 1.2em;
+    line-height: 0;
+    margin-left: 2px;
+    vertical-align: -0.1em;
+}
+a.preprint .ai {
+    display: inline;
+    line-height: 0;
+}
+a.preprint:hover {
+    color: #006400;
     text-decoration: none;
 }
 

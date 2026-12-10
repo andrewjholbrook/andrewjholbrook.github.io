@@ -1,1 +1,1 @@
-{% assign p = include.p %}{{ p.cite }}{% if p.areas.size > 0 %} <span class="tags">{% for id in p.areas %}{% assign a = site.data.areas | where: "id", id | first %}<a href="#{{ id }}" title="{{ a.name }}">{{ a.short }}</a>{% endfor %}</span>{% endif %}
+{% assign p = include.p %}{{ p.cite }}{% include preprint-links.html p=p %}{% if p.areas.size > 0 %} <span class="tags">{% for id in p.areas %}{% assign a = site.data.areas | where: "id", id | first %}<a href="#{{ id }}" title="{{ a.name }}">{{ a.short }}</a>{% endfor %}</span>{% endif %}

@@ -1,0 +1,11 @@
+{%- comment -%}
+  Links to the preprint version of a paper, shown next to it in the research
+  area lists, the software cards and the complete list: the arXiv and bioRxiv
+  symbols, and a small text tag for medRxiv, which has no symbol in the icon
+  set. Each one starts with a non-breaking space so it stays on the same line
+  as the text before it.
+{%- endcomment -%}
+{%- assign p = include.p -%}
+{%- if p.arxiv %}&nbsp;<a class="preprint" href="https://arxiv.org/abs/{{ p.arxiv }}" target="_blank" title="arXiv" aria-label="arXiv"><i class="ai ai-arxiv-square"></i></a>{% endif -%}
+{%- if p.biorxiv %}&nbsp;<a class="preprint" href="https://doi.org/{{ p.biorxiv }}" target="_blank" title="bioRxiv" aria-label="bioRxiv"><i class="ai ai-biorxiv-square"></i></a>{% endif -%}
+{%- if p.medrxiv %}&nbsp;<a class="chip" href="https://doi.org/{{ p.medrxiv }}" target="_blank" title="medRxiv">medRxiv</a>{% endif -%}

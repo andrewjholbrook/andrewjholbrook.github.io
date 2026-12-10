@@ -1,1 +1,20 @@
-{% assign p = include.p %}<li><span class="yr">{{ p.year }}</span><span class="ref">{% if p.url %}<a class="title" href="{{ p.url }}" target="_blank">{{ p.title }}</a>.{% else %}<span class="title">{{ p.title }}</span>.{% endif %} {% if p.url %}<a class="venue" href="{{ p.url }}" target="_blank">{{ p.venue }}</a>{% else %}<span class="venue">{{ p.venue }}</span>{% endif %}{% if p.pdf %}&nbsp;<a class="pdf" href="{{ p.pdf }}" target="_blank">PDF</a>{% endif %}</span></li>
+{%- comment -%}
+  One paper in a research area list or on a software card:
+  year, title, venue, PDF, preprint symbols.
+  The title links to the published version, or to the preprint if that is
+  all there is.
+{%- endcomment -%}
+{%- assign p = include.p -%}
+{%- assign link = p.url -%}
+{%- unless link -%}
+	{%- if p.arxiv -%}{%- assign link = "https://arxiv.org/abs/" | append: p.arxiv -%}
+	{%- elsif p.biorxiv -%}{%- assign link = "https://doi.org/" | append: p.biorxiv -%}
+	{%- elsif p.medrxiv -%}{%- assign link = "https://doi.org/" | append: p.medrxiv -%}
+	{%- endif -%}
+{%- endunless -%}
+<li><span class="yr">{{ p.year }}</span><span class="ref">
+	{%- if link %}<a class="title" href="{{ link }}" target="_blank">{{ p.title }}</a>{% else %}<span class="title">{{ p.title }}</span>{% endif %}.
+	{%- if p.venue %} {% if p.url %}<a class="venue" href="{{ p.url }}" target="_blank">{{ p.venue }}</a>{% else %}<span class="venue">{{ p.venue }}</span>{% endif %}{% endif -%}
+	{%- if p.pdf %}&nbsp;<a class="chip" href="{{ p.pdf }}" target="_blank">PDF</a>{% endif -%}
+	{%- include preprint-links.html p=p -%}
+</span></li>
