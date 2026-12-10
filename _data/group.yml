@@ -52,7 +52,7 @@ current:
 
   - name: Xi Sophie Wu
     role: Master's student
-    expertise: Markov chain Monte Carlo and stochastic processes
+    expertise: MCMC and stochastic processes
     links:
       - {label: LinkedIn, url: "https://www.linkedin.com/in/xi-sophia-wu-343650420/"}
 
