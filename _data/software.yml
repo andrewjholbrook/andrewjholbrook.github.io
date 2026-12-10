@@ -1,0 +1,75 @@
+# Software for the Software page, in the order shown.
+# `id` is the tag used under `software:` in _data/publications.yml; every
+# paper tagged with it is listed on that package's card automatically.
+
+- id: beast
+  name: BEAST X
+  tagline: Bayesian phylogenetic, phylogeographic and phylodynamic inference
+  description: >-
+    Open-source, cross-platform software that combines molecular phylogenetic
+    reconstruction with complex trait evolution, divergence-time dating and
+    coalescent demographics in an efficient statistical inference engine.
+    Many of the lab's phylogenetic methods are implemented and released here.
+  links:
+    - {label: GitHub, url: "https://github.com/beast-dev/beast-mcmc"}
+    - {label: Documentation, url: "https://beast.community"}
+
+- id: antsx
+  name: ANTsX
+  tagline: Advanced Normalization Tools for biological and medical imaging
+  description: >-
+    An open-source ecosystem for quantitative biological and medical imaging.
+    It comprises the ANTs core library, the ANTsR and ANTsPy interfaces for R
+    and Python, and their deep learning extensions ANTsRNet and ANTsPyNet.
+    Our Alzheimer's imaging work builds on its cortical thickness pipelines.
+  links:
+    - {label: GitHub, url: "https://github.com/ANTsX"}
+    - {label: ANTs, url: "https://github.com/ANTsX/ANTs"}
+    - {label: ANTsPy, url: "https://github.com/ANTsX/ANTsPy"}
+    - {label: ANTsR, url: "https://github.com/ANTsX/ANTsR"}
+
+- id: hphawkes
+  name: hpHawkes
+  tagline: High-performance Hawkes process library
+  description: >-
+    Fast Bayesian inference for the Hawkes process on GPUs and on vectorized,
+    multi-core CPUs. Available as an R package, as a standalone C++ library
+    or through a Java API.
+  links:
+    - {label: GitHub, url: "https://github.com/suchard-group/hawkes"}
+
+- id: massivemds
+  name: MassiveMDS
+  tagline: Massively parallel multidimensional scaling library
+  description: >-
+    Fast Bayesian multidimensional scaling on GPUs and on vectorized,
+    multi-core CPUs. Available as an R package, as a standalone C++ library
+    or through a Java API. GPU support uses the OpenCL framework.
+  links:
+    - {label: GitHub, url: "https://github.com/suchard-group/MassiveMDS"}
+
+- id: rcppxsimd
+  name: RcppXsimd
+  tagline: Xsimd C++ header-only library files for R
+  description: >-
+    Modern, portable C++ wrappers for SIMD intrinsics and parallelized,
+    optimized math implementations (SSE, AVX, NEON, AVX512). The package
+    distributes the <a href="https://github.com/xtensor-stack/xsimd" target="_blank">Xsimd</a>
+    library to R packages through CRAN, and both hpHawkes and MassiveMDS rely
+    on it.
+  links:
+    - {label: CRAN, url: "https://cran.r-project.org/package=RcppXsimd"}
+    - {label: GitHub, url: "https://github.com/OHDSI/RcppXsimd"}
+
+- id: uspopulationsampler
+  name: USPopulationSampler
+  tagline: Synthetic, population-weighted locations across the United States
+  description: >-
+    An R package that generates synthetic geospatial locations within census
+    block groups, for target counties, states or the entire U.S., sampled
+    according to Census Bureau population counts. Sampled locations can
+    optionally be assigned dates using COVID-19 data. Developed by lab member
+    Rithy Techavoan Yean.
+  links:
+    - {label: CRAN, url: "https://cran.r-project.org/package=USPopulationSampler"}
+    - {label: GitHub, url: "https://github.com/Techavoan/USPopulationSampler"}

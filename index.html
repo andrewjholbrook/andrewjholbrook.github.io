@@ -1,44 +1,35 @@
 ---
 layout: default
-title: Andrew Holbrook | Home
+title: Holbrook Lab
+home: true
 ---
-<!-- <div class="blurb">
-	<h1>Andrew J. Holbrook</h1>
-</div> -->
+<div class="hero">
+	<figure>
+		<img src="/crow.jpg" alt="Andrew Holbrook" width="640" height="480">
+		<figcaption>Photo by Jason Xu, 2026.</figcaption>
+	</figure>
 
-<div class="row">
-	<div class="col-1">
-</div>
-<div class="col-3">
-<figure>
-  <img SRC = "crow.jpg" BORDER = "0" width="85%">
-  <figcaption><small>Photo by Jason Xu, 2026.</small></figcaption>
-</figure>
-</div>
-
-<div class="col-3">
-<div class="title">
-	<b>Andrew J. Holbrook, Ph.D.</b><br>
-	Associate Professor of Biostatistics<br>
-	Fielding School of Public Health<br>
-	University of California, Los Angeles<br>
-	<i>aholbroo[at]g.ucla.edu</i><br>
-	<br>
-</div>
+	<div class="hero-text">
+		<h1>Holbrook Lab</h1>
+		<p class="lead">
+			We develop statistical and computational methods that make Bayesian inference
+			practical for large, complex data in the biomedical and public health sciences.
+		</p>
+		<p class="pi">
+			<b>Andrew J. Holbrook, Ph.D.</b><br>
+			Associate Professor of Biostatistics<br>
+			UCLA Fielding School of Public Health<br>
+			<i>aholbroo[at]g.ucla.edu</i>
+		</p>
+		{% include icons.html %}
+	</div>
 </div>
 
-
-<div class="row">
-	<div class="col-1"></div>
-	
-
-		<a href="https://scholar.google.com/citations?user=0CGN0BoAAAAJ&hl=en"><i class="ai ai-google-scholar-square ai-3x"></i></a>
-		 &emsp; &emsp;  
-		<a href="https://arxiv.org/a/holbrook_a_1.html"><i class="ai ai-arxiv-square ai-3x"></i></a>
-				 &emsp; &emsp;  
-		<a href="https://www.researchgate.net/scientific-contributions/2111018413_Andrew_Holbrook"><i class="ai ai-researchgate-square ai-3x"></i></a>
-		 &emsp; &emsp;
-		<a href="https://www.linkedin.com/in/andrew-holbrook-34681b291/"><i class="fa fa-linkedin-square fa-3x"></i></a>
-       
-</div> 
-
+<section class="funders">
+	<h2>Our work is supported by</h2>
+	<ul>
+		{% for f in site.data.funders %}
+		<li><a href="{{ f.url }}" target="_blank" title="{{ f.name }}"><img class="{{ f.id }}" src="{{ f.logo }}" alt="{{ f.name }}"></a></li>
+		{% endfor %}
+	</ul>
+</section>

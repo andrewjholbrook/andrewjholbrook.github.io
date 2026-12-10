@@ -1,87 +1,83 @@
 ---
 layout: default
-title: Andrew Holbrook | Research
+title: Holbrook Lab | Research
 ---
-<div class="col-1">
-      </div>
+<h1 id="top">Research</h1>
 
-      <div class="col-9">
+<p class="lead">
+	The Holbrook Lab develops statistical and computational methods that make Bayesian
+	inference practical for large, complex data in the biomedical and public health sciences.
+</p>
+<p>
+	Much of our work is in statistical phylogenetics, where we build scalable models for how
+	viruses evolve and spread, and in neuroscience, where we study brain imaging and neural
+	recordings for early detection of Alzheimer's disease. Underlying both is a methodological
+	core: new Markov chain Monte Carlo algorithms, including multiproposal and quantum
+	parallel MCMC, and high-performance implementations on GPUs and multicore hardware that
+	bring inference to millions of observations.
+</p>
 
-            <font size=5><b>Doctoral thesis:</b></font>&nbsp; Holbrook A. Geometric Bayes, Diss. <i><a href="https://escholarship.org/uc/item/1rs3p8k7" target="_blank">UC Irvine</a></i>, 2018. Advisor: Prof. Babak Shahbaba, Ph.D.<br /><br />
-      
-  <h3>Preprints:</h3>
-  <ul id="preprints">
-    <li>Yean R, <b>Zhang J</b>, <b>Holbrook A</b>. Synthetic spatiotemporal Covid-19 data replicates generated via the USPopulationSampler R package, <i><a href="https://doi.org/10.64898/2026.08.20.26360919" target="_blank">medRxiv preprint</a></i>, (2026+): submitted to Scientific Data. </li>
-    <li>Monti F, <b>Holbrook A</b>, Glatt-Holtz N, Suchard M. Stable matrix parametrizations and structured adjoints for Ornstein-Uhlenbeck processes, <i><a href="https://arxiv.org/abs/2608.16401" target="_blank">arXiv preprint</a></i>, (2026+): submitted to JASA.</li>
-  <li>Glatt-Holtz N, <b>Holbrook A</b>, Krometis J, Mondaini C. Mad props: parallelism in MCMC through the lens of the infinite proposal limit, <i><a href="https://arxiv.org/abs/2605.21899" target="_blank">arXiv preprint</a></i>, (2026+): submitted to Transactions of Mathematics and its Applications.</li>
-        <li><b>Sheth A</b>, Smith A, <b>Holbrook A</b>. Fast approximate Bayesian multidimensional scaling with consistency
- guarantees, <i><a href="https://arxiv.org/abs/2605.30687" target="_blank">arXiv preprint</a></i>, (2026+): submitted to TMLR.</li>
-    <li><b>Senn G</b>, Glatt-Holtz N, Carigi J, <b>Holbrook A</b>, Tjelmeland H. Multiproposal elliptical slice sampling, <i><a href="https://arxiv.org/abs/2602.22358" target="_blank">arXiv preprint</a></i>, (2026+): working paper.</li>
-    <li>  <b>Senn G</b>, Tjelmeland H, Glatt-Holtz N, Walker M, <b>Holbrook A</b>. Bayesian semi-blind deconvolution at scale, <i><a href="https://arxiv.org/abs/2601.09677" target="_blank">arXiv preprint</a></i>, (2026+): submitted to JCGS. </li>
-    <li>Zwang T, <b>Zhang J</b>, Gelb-Bicknell R, Wolf N, Chanchykov V, Zhu H, Agastra E, Devine A, <b>O'Dell R</b>, <b>Holbrook A</b>,  Bennett R,  Hyman B. Tau drives cell specific functional isolation of the hippocampal formation, <i><a href="https://doi.org/10.1101/2025.08.10.669580" target="_blank">bioRxiv preprint</a></i>, (2025+): submitted to Science.</li>
-        <li> Ko S, Suchard M, <b>Holbrook A</b>. Scaling Hawkes processes to one million COVID-19 cases, <i><a href="https://arxiv.org/abs/2407.11349" target="_blank">arXiv preprint</a></i>, (2024+): working paper. </li>
-        <li> Li Y, Ghafari M, <b>Holbrook A</b>, Boonen I, Amor N, Catalano S, Webster J, et al. The evolutionary history of hepaciviruses, <i><a href="https://doi.org/10.1101/2023.06.30.547218" target="_blank">bioRxiv preprint</a></i>, (2023+): working paper. </li>
-  </ul>
-  
-     <h3>Book chapters:</h3>
-       <ol id="pubs" reversed>
-         <li>Glatt-Holtz N, <b>Holbrook A</b>, Krometis J, Mondaini C, <b>Sheth A</b>. "Sacred and profane: from the involutive theory of MCMC to helpful Hamiltonian hacks." In Craiu, R.V., Vats, D., Jones, G.L., Brooks, S., Gelman, A., Meng, X.L. (eds.). Handbook of Markov Chain Monte Carlo, Second Edition, (2026): Routledge. <i><a href="http://arxiv.org/abs/2410.17398" target="_blank">arXiv preprint</a></i>  </li>
-         
-         <li>Ko S, <b>Zhang J</b>, <b>Holbrook A</b>. “Scaling Hawkes Processes.” In Loeffler, C., Rosenberger, J.L., and Xue, L. (eds.). Gun
-Violence: The Statistical Issues, (2026): Routledge. <i><a href="http://arxiv.org/abs/2607.16081" target="_blank">arXiv preprint</a></i></li>
-         
-          <li><b>Holbrook A</b>, Nishimura A, Ji X, Suchard M. "Computational statistics and data science in the twenty-first century." In Piegorsch, 
-W.W., Levine, R.A., Zhang, H.H., and Lee, T.C.M. (eds.). Computational 
-Statistics in Data Science, (2022): 
-John Wiley & Sons. <b><a href="https://doi.org/10.1002/9781118445112.stat08324" target="_blank"> DOI</a></b>, <b><a href="papers/21.pdf" target="_blank"> PDF</a></b> </li>
-       </ol>
-            
-  <h3>Refereed publications:</h3>
+<ul class="area-index">
+	{% for area in site.data.areas %}
+	<li><a href="#{{ area.id }}">{{ area.name }}</a></li>
+	{% endfor %}
+	<li><a href="#publications">Complete publication list</a></li>
+</ul>
 
-  <ol id="pubs" reversed>
-        <li> <b>Sheth A</b>, Smith A, <b>Holbrook A</b>. Sparse Bayesian multidimensional scaling(s), <i><a href="https://doi.org/10.1007/s00180-025-01696-1" target="_blank">Computational Statistics</a></i>, 41.12 (2026). <a href="papers/Sheth.pdf" target="_blank"><b>PDF</b></a></li></li>
-    <li>Baele G, Ji X, Hassler G, McCrone J, Shao Y, Zhang Z, <b>Holbrook A</b>, Lemey P, Drummond A, Rambaut A, Suchard M. BEAST X for Bayesian phylogenetic, phylogeographic and phylodynamic inference, <i><a href="https://www.nature.com/articles/s41592-025-02751-x" target="_blank">Nature Methods</a></i>, 22 (2025): 1653–1656. <a href="papers/natmeth.pdf" target="_blank"><b>PDF</b></a></li>
-    <li> Lin C, Chen K, Lemey P, Suchard M, <b>Holbrook A</b>, Hsieh M. Quantum speedups for multiproposal MCMC, <i><a href="https://doi.org/10.1214/25-BA1546" target="_blank">Bayesian Analysis</a></i>, (2025): in press. </li>
-    <li><b>Williams R</b>, Nalisnick E, <b>Holbrook A</b>. Scalable generative modeling of weighted graphs, <i><a href="https://openreview.net/forum?id=yWKkBOcD18" target="_blank">Transactions of Machine Learning Research</a></i>, (2025).
-    <li>Glatt-Holtz N, Harris R, <b>Holbrook A</b>, Krometis J, Kurniawan Y, Ringer H, Whitehead J. Embracing uncertainty in "small data" problems: estimating earthquakes from historical anecdotes, <i><a href="https://doi.org/10.1029/2025JH000667" target="_blank">Journal of Geophysical Research: Machine Learning and Computation</a></i>, 2.3 (2025): e2025JH000667. <a href="papers/tsunami.pdf" target="_blank"><b>PDF</b></a></li>
-    <li> Didier G, Glatt-Holtz N, <b>Holbrook A</b>, Magee A, Suchard M. On the surprising effectiveness of a simple matrix exponential derivative approximation, with application to global SARS-CoV-2, <i><a href="https://doi.org/10.1073/pnas.2318989121" target="_blank">Proceedings of the National Academy of Sciences</a></i>, 121.3 (2024): e2318989121. <a href="papers/pnas.pdf" target="_blank"><b>PDF</b></a></li>
-                        <li> <b>Su E</b>, Weiss R, Nouri-Mahdavi K, <b>Holbrook A</b>. A spatially varying hierarchical random effects model for longitudinal macular structural data in glaucoma patients, <i><a href="http://dx.doi.org/10.1214/24-AOAS1944" target="_blank">Annals of Applied Statistics</a></i>, 18.4 (2024): 3444-3466. <a href="papers/ericasu.pdf" target="_blank"><b>PDF</b></a></li>
-                <li>Glatt-Holtz N, <b>Holbrook A</b>, Krometis J, Mondaini C. Parallel MCMC algorithms: theoretical foundations, algorithm design, case studies, <i><a href="https://doi.org/10.1093/imatrm/tnae004" target="_blank">Transactions of Mathematics and its Applications</a></i>, 8.2 (2024).  <a href="papers/pmcmc.pdf" target="_blank"><b>PDF</b></a></li>
-                <li> Magee A, <b>Holbrook A</b>, Pekar J, Caviedes-Solis I, Matsen F IV, Baele G, Wertheim J, Ji X, Lemey P, Suchard M. Random-effects substitution models for phylogenetics via scalable gradient approximations, <i><a href="https://doi.org/10.1093/sysbio/syae019" target="_blank">Systematic Biology</a></i>, 73.3 (2024): 562–578. <a href="papers/syae019-2.pdf" target="_blank"><b>PDF</b></a></li>
-                <li> Tustison N, Yassa M, Rizvi B, Cook P, <b>Holbrook A</b>, Sathishkumar M, Tustison M, Gee J, Stone J, Avants B. ANTsX neuroimaging-derived structural phenotypes of UK Biobank, <i><a href="https://doi.org/10.1038/s41598-024-59440-6" target="_blank">Scientific Reports</a></i>, 14.8848 (2024). <a href="papers/ANTsUKB.pdf" target="_blank"><b>PDF</b></a></li>   
-        <li><b>Holbrook A</b>. A quantum parallel Markov chain Monte Carlo, <i><a href="https://doi.org/10.1080/10618600.2023.2195890" target="_blank">Journal of Computational and Graphical Statistics</a></i>, 32.4 (2023): 1402-1415. <a href="papers/qpmcmc.pdf" target="_blank"><b>PDF</b></a></li>
-        <li>Zhang Z, Nishimura A, Trovão S, Cherry J, <b>Holbrook A</b>, Ji X, Lemey P, Suchard M. Accelerating Bayesian inference of dependency between mixed-type biological traits, <i><a href="https://doi.org/10.1371/journal.pcbi.1011419" target="_blank">PLOS Computational Biology</a></i>, 19.8 (2023): e1011419. <a href="papers/journal.pcbi.1011419.pdf" target="_blank"><b>PDF</b></a></li>
-                <li><b>Holbrook A</b>. Generating MCMC proposals by randomly rotating the regular simplex, <i><a href="https://doi.org/10.1016/j.jmva.2022.105106" target="_blank">Journal of Multivariate Analysis</a></i>, 194 (2023): 105106. <a href="papers/simpl.pdf" target="_blank"><b>PDF</b></a>  </li>
-                <li> Hassler G, Gallone B, Aristide L, Allen W, Tolkoff M, <b>Holbrook A</b>, Baele G, Lemey P, Suchard M. Principled, practical, flexible, fast: a new approach to phylogenetic factor analysis, <i><a href="https://doi.org/10.1111/2041-210X.13920" target="_blank">Methods in Ecology and Evolution</a></i>, 13 (2022): 2181-2197. <a href="papers/ppff.pdf" target="_blank"><b>PDF</b></a>
-                            <li> <b>Holbrook A</b>, Ji X, Suchard M. From viral evolution to spatial contagion: a biologically modulated Hawkes model, <i><a href="https://doi.org/10.1093/bioinformatics/btac027" target="_blank">Bioinformatics</a></i>, 38.7 (2022): 1846-1856. <a href="papers/phyloHawkes.pdf" target="_blank"><b>PDF</b></a>
-                    <li> <b>Holbrook A</b>, Ji X, Suchard M. Bayesian mitigation of spatial coarsening for a Hawkes model applied to gunfire, wildfire and viral contagion, <i><a href="http://dx.doi.org/10.1214/21-AOAS1517" target="_blank">Annals of Applied Statistics</a></i>, 16.1 (2022): 573-595. <a href="papers/spatialCoarsening.pdf" target="_blank"><b>PDF</b></a>
-                            <li> Tustison N, Cook P, <b>Holbrook A</b>, et al. ANTsX: A dynamic ecosystem for quantitative biological and medical imaging, <i><a href="https://doi.org/10.1038/s41598-021-87564-6" target="_blank">Scientific Reports</a></i>, 11.9068 (2021). <a href="papers/ANTsX.pdf" target="_blank"><b>PDF</b></a>
-                    <li> <b>Holbrook A</b>, Loeffler C, Flaxman S, Suchard M. Scalable Bayesian inference for self-excitatory stochastic processes applied to big American gunfire data, <i><a href="https://doi.org/10.1007/s11222-020-09980-4" target="_blank">Statistics and Computing</a></i>, 31.4 (2021). <a href="papers/DCGunfire.pdf" target="_blank"><b>PDF</b></a>
-                     <li> <b>Holbrook A</b>, Lemey P, Baele G, Dellicour S, Brockmann D, Rambaut A, Suchard M. Massive parallelization boosts big Bayesian multidimensional scaling, <i><a href="https://doi.org/10.1080/10618600.2020.1754226" target="_blank">Journal of Computational and Graphical Statistics</a></i>, 30.1 (2021): 11-24. <a href="papers/massive.pdf" target="_blank"><b>PDF</b></a>
-                    <li> <b>Holbrook A</b>, Tustison N, Marquez F, Roberts J, Yassa M, Gillen D. Anterolateral entorhinal cortex thickness as a new biomarker for early detection of Alzheimer’s disease, <i><a href="https://alz-journals.onlinelibrary.wiley.com/doi/full/10.1002/dad2.12068" target="_blank">Alzheimer's & Dementia: Diagnosis, Assessment & Disease Monitoring</a></i>, 12.1 (2020). <a href="papers/dad2.12068.pdf" target="_blank"><b>PDF</b></a>
-                        <li> Ji X, Zhang Z, <b>Holbrook A</b>, Nishimura A, Baele G, Rambaut A, Lemey P, Suchard M. Gradients <i>do</i> grow on trees: a linear-time O(N)-dimensional gradient for statistical phylogenetics, <i><a href="https://doi.org/10.1093/molbev/msaa130" target="_blank">Molecular Biology and Evolution</a></i>, 37.10 (2020): 3047–3060. <a href="papers/msaa130.pdf" target="_blank"><b>PDF</b></a>
-        <li> Shahbaba B, Lan S, Streets J, <b>Holbrook A</b>. Nonparametric Fisher geometry with application to density estimation, <i><a href="http://proceedings.mlr.press/v124/holbrook20a.html" target="_blank">Proceedings of the 36th Conference on Uncertainty in Artificial Intelligence (UAI)</a></i>, in PMLR 124 (2020): 101-110. <a href="http://www.auai.org/uai2020/proceedings/58_main_paper.pdf" target="_blank"><b>PDF</b></a>
-            <li> <b>Holbrook A</b>, Lumley T, Gillen D. Estimating prediction error for complex samples, <i><a href="https://doi.org/10.1002/cjs.11527" target="_blank">Canadian Journal of Statistics</a></i>, 48.2 (2020): 204-221. <a href="papers/HTE.pdf" target="_blank"><b>PDF</b></a>
-    <li> Lan S, <b>Holbrook A</b>, Elias G, Fortin N, Ombao H, Shahbaba B. Flexible Bayesian Dynamic Modeling of Correlation and Covariance Matrices, <i><a href="https://projecteuclid.org/euclid.ba/1572858051" target="_blank">Bayesian Analysis</a></i>, 15.4 (2020): 1199-1228. <a href="papers/Lan.pdf" target="_blank"><b>PDF</b></a>
-        <li> Tustison N, <b>Holbrook A</b>, Avants B, Roberts J, Cook P, Reagh Z, Stone J, Gillen D, Yassa M. Longitudinal mapping of cortical thickness measurements: an Alzheimer’s Disease Neuroimaging Initiative-based evaluation study, <i><a href="https://content.iospress.com/articles/journal-of-alzheimers-disease/jad190283" target="_blank">Journal of Alzheimer's Disease</a></i>, 71.1 (2019): 165-183. <a href="papers/tustison.pdf" target="_blank"><b>PDF</b></a>
-        <li> Li L, <b>Holbrook A</b>, Shahbaba B, Baldi P.
-      Neural network gradient Hamiltonian Monte Carlo,
-      <i><a href="https://link.springer.com/article/10.1007/s00180-018-00861-z" target="_blank">Computational Statistics</a></i>,
-      34.1 (2019): 281-299. <a href="papers/Li.pdf" target="_blank"><b>PDF</b></a>
-    <li> <b>Holbrook A</b>.
-          Differentiating the pseudo determinant,
-       <i><a href="https://doi.org/10.1016/j.laa.2018.03.018" target="_blank">Linear Algebra and its Applications</a></i>,
-          548 (2018): 293-304. <a href="papers/pseudo.pdf" target="_blank"><b>PDF</b></a>
-    <li> <b>Holbrook A</b>, Lan S, Vandenberg-Rodes A, Shahbaba B.
-          Geodesic Lagrangian Monte Carlo over the space of positive definite matrices: with application to Bayesian spectral density estimation,
-         <i><a href="https://doi.org/10.1080/00949655.2017.1416470" target="_blank">Journal of Statistical Computation and Simulation</a></i>,
-         88.5 (2018): 982-1002. <a href="papers/PD.pdf" target="_blank"><b>PDF</b></a>
-    <li> <b>Holbrook A</b>, Vandenberg-Rodes A, Fortin N, Shahbaba B.
-          A Bayesian supervised dual‐dimensionality reduction model for simultaneous decoding of LFP and spike train signals,
-       <i><a href="https://doi.org/10.1002/sta4.137" target="_blank">Stat</a></i>,
-          6.1 (2017): 53-67. <a href="papers/sDDRmodel.pdf" target="_blank"><b>PDF</b></a>
-    <li> Grill J, <b>Holbrook A</b>, Pierce A, Hoang D, Gillen D.
-          Attitudes toward potential participant registries,
-                 <i><a href="https://content.iospress.com/articles/journal-of-alzheimers-disease/jad160873" target="_blank">Journal of Alzheimer's Disease</a></i>,
-          56.3 (2017): 939-946. <a href="papers/Grill.pdf" target="_blank"><b>PDF</b></a>
-  </ol>
+{% comment %} Papers within each area are listed newest first. {% endcomment %}
+{% assign years = site.data.publications | map: "year" | uniq | sort | reverse %}
+
+{% for area in site.data.areas %}
+<section class="area" id="{{ area.id }}">
+	<div class="area-head">
+		<figure>
+			<img src="{{ area.image }}" alt="{{ area.image_alt }}" width="900" height="600">
+			<figcaption>{{ area.image_caption }}</figcaption>
+		</figure>
+		<div class="area-text">
+			<h2>{{ area.name }}</h2>
+			<p>{{ area.blurb }}</p>
+		</div>
+	</div>
+	<div class="label">Papers</div>
+	<ul class="papers">
+		{% for y in years %}{% for p in site.data.publications %}{% if p.year == y and p.areas contains area.id %}
+		{% include paper-row.html p=p %}
+		{% endif %}{% endfor %}{% endfor %}
+		{% if area.id == 'geometry' %}
+		<li><span class="yr">2018</span><span class="ref"><a class="title" href="https://escholarship.org/uc/item/1rs3p8k7" target="_blank">Geometric Bayes</a>. <a class="venue" href="https://escholarship.org/uc/item/1rs3p8k7" target="_blank">Doctoral thesis, UC Irvine</a></span></li>
+		{% endif %}
+	</ul>
+</section>
+{% endfor %}
+
+<section id="publications">
+<h2>Complete publication list</h2>
+
+<p><b>Doctoral thesis:</b> Holbrook A. Geometric Bayes, Diss. <i><a href="https://escholarship.org/uc/item/1rs3p8k7" target="_blank">UC Irvine</a></i>, 2018. Advisor: Prof. Babak Shahbaba, Ph.D.</p>
+<p class="small">Names of lab members are in bold. Tags link back to the research areas above.</p>
+
+<h3>Preprints</h3>
+<ul class="pubs">
+	{% assign items = site.data.publications | where: "kind", "preprint" %}
+	{% for p in items %}<li>{% include paper-cite.html p=p %}</li>
+	{% endfor %}
+</ul>
+
+<h3>Book chapters</h3>
+<ol class="pubs" reversed>
+	{% assign items = site.data.publications | where: "kind", "chapter" %}
+	{% for p in items %}<li>{% include paper-cite.html p=p %}</li>
+	{% endfor %}
+</ol>
+
+<h3>Refereed publications</h3>
+<ol class="pubs" reversed>
+	{% assign items = site.data.publications | where: "kind", "article" %}
+	{% assign last_year = "" %}
+	{% for p in items %}{% assign y = p.year | append: "" %}
+	<li>{% if y != last_year %}<span class="year">{{ y }}</span><br>{% assign last_year = y %}{% endif %}{% include paper-cite.html p=p %}</li>
+	{% endfor %}
+</ol>
+<p class="back-to-top"><a href="#top">&uarr; Back to top</a></p>
+</section>

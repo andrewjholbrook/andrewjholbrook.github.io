@@ -1,146 +1,454 @@
-h3 {
-    margin-top: 0em;
-}
+/* Holbrook Lab: plain, low-tech style.
+   Colors kept from the original site:
+   background #F6F6F6, lab name #006400, links #4372AA, year badges #7AA9DD. */
 
-body {
-    margin: 60px auto;
-    width: 70%;
-}
-nav ul, footer ul {
-    font-family:'Helvetica', 'Arial', 'Sans-Serif';
-    padding: 0px;
-    list-style: none;
-    font-weight: bold;
-}
-nav ul li, footer ul li {
-    display: inline;
-    margin-right: 20px;
-}
 * {
     box-sizing: border-box;
 }
-a {
+
+html {
+    font-family: 'Open Sans', Times, serif;
+    font-size: 19px;
+    background-color: #F6F6F6;
+    color: #333;
+}
+
+body {
+    margin: 40px auto;
+    padding: 0 20px;
+    max-width: 960px;
+    line-height: 1.45;
+}
+
+/* ---------- Navigation ---------- */
+
+nav ul {
+    font-family: 'Helvetica', 'Arial', sans-serif;
+    padding: 0;
+    margin: 0 0 30px 0;
+    list-style: none;
+    font-weight: bold;
+}
+nav ul li {
+    display: inline-block;
+    margin: 0 18px 8px 0;
+}
+nav li.lab-name a {
     color: #006400;
+    font-size: 1.2em;
+    margin-right: 10px;
+}
+
+/* ---------- Text ---------- */
+
+a, a:link, a:visited {
+    color: #4372AA;
     text-decoration: none;
 }
 a:hover {
     text-decoration: underline;
 }
+
+h1, h2, h3 {
+    font-family: 'Helvetica', 'Arial', sans-serif;
+    color: #222;
+}
 h1 {
-    font-size: 3em;
-    font-family:'Helvetica', 'Arial', 'Sans-Serif';
+    font-size: 2em;
+    margin: 0 0 14px 0;
 }
+h2 {
+    font-size: 1.35em;
+    margin: 40px 0 14px 0;
+    padding-bottom: 6px;
+    border-bottom: 1px solid #d5d5d5;
+}
+h3 {
+    font-size: 1.1em;
+    margin: 28px 0 10px 0;
+}
+
 p {
-    font-size: 1.5em;
-    line-height: 1.4em;
-    color: #333;
-}
-.row:after {
-    content: "";
-    clear: both;
-    display: block;
-}
-html {
-  font-family: 'Open Sans', Times, serif;
-  font-size: 20px;
-  background-color: #F6F6F6;
-}
-a:link {
-    text-decoration: none;
-    color: #4372AA;
-}
-.title {
-      font-size: 1.5em;
-      margin:0;
-      padding: 0 0 0 15px;
-			text-align:left;
-}
-footer {
-    border-top: 1px solid #d5d5d5;
-    font-size: .8em;
+    margin: 0 0 14px 0;
 }
 
-ul.posts { 
-    margin: 20px auto 40px; 
-    font-size: 1.5em;
-}
-
-ul.posts li {
-    list-style: none;
-}
 img {
     max-width: 100%;
     height: auto;
-    margin: 0 0 5 0px;
 }
-[class*="col-"] {
+
+.lead {
+    font-size: 1.16em;
+    line-height: 1.4;
+    color: #222;
+}
+
+.small {
+    font-size: 0.85em;
+    color: #666;
+}
+
+/* Small sans-serif label, used above the funder logos and paper lists. */
+.label, .funders h2 {
+    font-family: 'Helvetica', 'Arial', sans-serif;
+    font-size: 0.68em;
+    font-weight: bold;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: #777;
+}
+
+/* ---------- Cards (Group, Research, Software) ---------- */
+
+.person, .package, .area, .funders ul {
+    background: white;
+    border: 1px solid #e0e0e0;
+}
+
+/* ---------- Home ---------- */
+
+.hero {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px 44px;
+    align-items: center;
+    margin-top: 44px;
+}
+.hero figure {
+    flex: 1 1 300px;
+    max-width: 430px;
+    margin: 0;
+}
+.hero figure img {
+    display: block;
+    width: 100%;
+    background: white;
+    border: 1px solid #e0e0e0;
+    padding: 6px;
+}
+.hero figcaption {
+    font-size: 0.7em;
+    color: #777;
+    margin-top: 5px;
+}
+.hero-text {
+    flex: 1 1 340px;
+}
+.hero h1 {
+    font-size: 2.4em;
+    margin-bottom: 14px;
+}
+.hero .lead {
+    margin-bottom: 20px;
+}
+.hero .pi {
+    margin-bottom: 16px;
+}
+
+.funders {
+    margin-top: 64px;
+}
+.funders h2 {
+    margin: 0 0 8px 0;
+    padding: 0;
+    border: 0;
+}
+.funders ul {
+    list-style: none;
+    margin: 0;
+    padding: 22px 30px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px 30px;
+}
+.funders li {
+    display: flex;
+}
+.funders a {
+    display: block;
+}
+.funders img {
+    display: block;
+    width: auto;
+    max-width: none;
+    height: 44px;
+}
+/* Heights tuned so that the five logos carry similar visual weight. */
+.funders img.nih     { height: 44px; }
+.funders img.nsf     { height: 62px; }
+.funders img.curealz { height: 36px; }
+.funders img.kavli   { height: 46px; }
+.funders img.toffler { height: 42px; }
+
+/* ---------- Icons ---------- */
+
+.icons a {
+    font-size: 2.2em;
+    margin-right: 14px;
+    color: #4372AA;
+}
+.icons a:hover {
+    text-decoration: none;
+    color: #006400;
+}
+
+/* ---------- Research areas ---------- */
+
+.area-index {
+    list-style: none;
+    padding: 0;
+    margin: 22px 0 4px 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+.area-index a {
+    display: block;
+    font-family: 'Helvetica', 'Arial', sans-serif;
+    font-size: 0.74em;
+    font-weight: bold;
+    background: white;
+    border: 1px solid #d5d5d5;
+    padding: 5px 10px;
+}
+.area-index a:hover {
+    border-color: #4372AA;
+    text-decoration: none;
+}
+
+.area {
+    margin: 26px 0;
+    padding: 24px 26px 12px 26px;
+}
+.area-head {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px 28px;
+    align-items: flex-start;
+}
+.area figure {
+    flex: 0 0 300px;
+    max-width: 100%;
+    margin: 0;
+}
+.area figure img {
+    display: block;
+    width: 100%;
+    border: 1px solid #e0e0e0;
+}
+.area figcaption {
+    font-size: 0.68em;
+    line-height: 1.35;
+    color: #777;
+    margin-top: 6px;
+}
+.area .area-text {
+    flex: 1 1 340px;
+}
+.area h2 {
+    font-size: 1.3em;
+    margin: 0 0 10px 0;
+    padding: 0;
+    border: 0;
+}
+
+.area .label {
+    margin-top: 20px;
+}
+
+/* Paper rows: year, title, venue, PDF. Used on Research and Software. */
+ul.papers {
+    list-style: none;
+    margin: 6px 0 0 0;
+    padding: 0;
+    font-size: 0.88em;
+    line-height: 1.35;
+}
+ul.papers li {
+    display: flex;
+    gap: 14px;
+    padding: 8px 0;
+    border-top: 1px solid #ececec;
+}
+ul.papers .yr {
+    flex: 0 0 2.6em;
+    font-family: 'Helvetica', 'Arial', sans-serif;
+    font-size: 0.82em;
+    color: #888;
+    padding-top: 0.2em;
+}
+ul.papers .ref {
+    flex: 1 1 auto;
+    min-width: 0;
+}
+ul.papers a.title, ul.papers a.title:link, ul.papers a.title:visited {
+    color: #222;
+}
+ul.papers a.title:hover {
+    color: #4372AA;
+}
+ul.papers .venue {
+    font-style: italic;
+}
+ul.papers span.venue {
+    color: #666;
+}
+ul.papers a.pdf {
+    font-family: 'Helvetica', 'Arial', sans-serif;
+    font-size: 0.72em;
+    font-weight: bold;
+    border: 1px solid #c5d3e6;
+    padding: 0 5px;
+    margin-left: 2px;
+    white-space: nowrap;
+    vertical-align: 0.1em;
+}
+ul.papers a.pdf:hover {
+    border-color: #4372AA;
+    text-decoration: none;
+}
+
+.back-to-top {
+    font-family: 'Helvetica', 'Arial', sans-serif;
+    font-size: 0.8em;
+}
+
+/* ---------- Complete publication list ---------- */
+
+#publications {
+    margin-top: 50px;
+}
+ol.pubs, ul.pubs {
+    padding-left: 30px;
+}
+ol.pubs li, ul.pubs li {
+    margin: 0 0 12px 0;
+}
+.tags a {
+    font-family: 'Helvetica', 'Arial', sans-serif;
+    font-size: 0.7em;
+    color: #777;
+    border: 1px solid #ccc;
+    padding: 0 4px;
+    margin-right: 3px;
+    white-space: nowrap;
+}
+.tags a:hover {
+    color: #4372AA;
+    border-color: #4372AA;
+    text-decoration: none;
+}
+.year {
+    display: inline-block;
+    background-color: #7AA9DD;
+    color: #F5F5F5;
+    font-family: 'Helvetica', 'Arial', sans-serif;
+    font-weight: bold;
+    padding: 2px 8px;
+    margin: 14px 0 6px 0;
+}
+
+/* ---------- Group and Software cards ---------- */
+
+.people, .software {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(380px, 1fr));
+    gap: 18px 30px;
+}
+.person {
+    padding: 12px 16px;
+}
+.person .name, .package .name {
+    font-family: 'Helvetica', 'Arial', sans-serif;
+    font-weight: bold;
+    font-size: 1.05em;
+}
+.person .role, .package .role {
+    color: #555;
+    font-style: italic;
+}
+.person .photo {
     float: left;
-    border-top: 0px solid white;
-    border-bottom: 0px solid white;
-    padding-top: 1rem;
-    padding-bottom: 1rem;
-    min-height: 1px;
-
+    width: 90px;
+    height: 90px;
+    object-fit: cover;
+    margin: 0 14px 6px 0;
+}
+.person:after {
+    content: "";
+    display: block;
+    clear: both;
+}
+.links {
+    font-family: 'Helvetica', 'Arial', sans-serif;
+    font-size: 0.8em;
 }
 
-.col-1 {width: 0.00%;}
-.col-2 {width: 20.5%; }
-.col-3 {width: 49.5%;}
-.col-4 {width: 100%;}
-.col-5 {width: 41.66%;}
-.col-6 {width: 50%;}
-.col-7 {width: 58.33%;}
-.col-8 {width: 100%;}
-.col-9 {width: 100%;}
-.col-10 {width: 100%;}
-.col-11 {width: 100%;}
-.col-12 {width: 100%;}
+.software {
+    margin-top: 24px;
+}
+.package {
+    padding: 16px 20px 8px 20px;
+}
+.package p {
+    margin: 8px 0;
+}
+.package .label {
+    margin-top: 16px;
+}
+.package ul.papers {
+    font-size: 0.82em;
+}
+
+/* ---------- Simple lists (Talks, Teaching) ---------- */
 
 #news {
-			list-style:none;
-			text-align:left;
-	margin: 0;
-	padding: 15;
-		}
-
+    list-style: none;
+    padding: 0;
+}
 #news li {
-  margin: 10px 0;
+    margin: 12px 0;
 }
 
-#preprints ul {
-	
+/* ---------- CV ---------- */
+
+.pdfobject-container {
+    width: 100%;
+    height: 900px;
 }
 
-#preprints li {
-    padding: 0 0 10 0px;
-    margin: 10px 0;
+/* ---------- Footer ---------- */
+
+footer {
+    margin-top: 60px;
+    padding-top: 12px;
+    border-top: 1px solid #d5d5d5;
+    font-size: 0.8em;
+    color: #666;
+}
+footer .icons a {
+    font-size: 1.8em;
 }
 
-
-#pubs ol {
-
+@media (max-width: 860px) {
+    .funders ul { justify-content: center; gap: 26px 40px; }
 }
 
-#pubs li {
-    padding: 0 0 10 0px;
-    margin: 10px 0;
+@media (max-width: 720px) {
+    .hero { margin-top: 10px; }
+    .hero figure { flex-basis: 100%; max-width: 100%; }
 }
 
-#pubs li.afteryear {
-  padding: 10 0 10 0px;
-}
-
-
-
-#pubs li.year {
-  display:inline-block;
-  background-color: #7AA9DD;
-  list-style-type: none;
-  margin-left: 0px;
-  padding: 5 5 5 5px;
-  text-align: center;
-  color:#F5F5F5;
-  font: Helvetica, Verdana, sans-serif;
-  font-size: 1.2em;
-  font-weight: bold;
+@media (max-width: 600px) {
+    html { font-size: 17px; }
+    body { margin-top: 20px; }
+    .hero h1 { font-size: 2em; }
+    .area { padding: 16px 16px 6px 16px; }
+    .area figure { flex-basis: 100%; }
+    .people, .software { grid-template-columns: 1fr; }
+    .funders { margin-top: 44px; }
+    .funders ul { padding: 20px 16px; }
+    .pdfobject-container { height: 600px; }
 }

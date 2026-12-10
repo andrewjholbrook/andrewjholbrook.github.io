@@ -1,0 +1,8 @@
+{% assign m = include.person %}<div class="person">
+	{% if m.photo %}<img class="photo" src="{{ m.photo }}" alt="{{ m.name }}">{% endif %}
+	<div class="name">{{ m.name }}</div>
+	<div class="role">{{ m.role }}</div>
+	<div>{{ m.expertise }}</div>
+	{% if m.now %}<div><b>Now:</b> {{ m.now }}</div>{% endif %}
+	{% if m.links %}<div class="links">{% for l in m.links %}<a href="{{ l.url }}" target="_blank">{{ l.label }}</a>{% unless forloop.last %} &middot; {% endunless %}{% endfor %}</div>{% endif %}
+</div>

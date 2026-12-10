@@ -1,0 +1,92 @@
+# Research areas, in the order they appear on the Research page.
+# `id` is the tag used in _data/publications.yml.
+# Illustrations are 900x600 (3:2) crops in /images/research/.
+
+- id: phylo
+  short: "Phylogenetics"
+  name: Statistical phylogenetics
+  image: /images/research/phylogenetics.jpg
+  image_alt: Map of inferred viral dispersal routes into and across Great Britain
+  image_caption: Phylogeographic reconstruction of viral spread, from <a href="https://www.nature.com/articles/s41592-025-02751-x" target="_blank">BEAST X</a> (Nature Methods, 2025).
+  blurb: >-
+    We build scalable Bayesian models for how pathogens evolve and spread,
+    from substitution processes along the branches of a tree to the global
+    movement of viruses such as SARS-CoV-2 and influenza. Much of this work
+    is implemented in the <a href="/software">BEAST X</a> software, with new
+    gradients and approximations that make inference practical for thousands
+    of sequences.
+
+- id: neuro
+  short: "Neuroscience"
+  name: Neuroscience, imaging and Alzheimer's disease
+  image: /images/research/neuroscience.jpg
+  image_alt: Three-dimensional brain renderings colored by regional variability in cortical thickness
+  image_caption: Regional variability in cortical thickness on an ADNI brain template, from <a href="https://content.iospress.com/articles/journal-of-alzheimers-disease/jad190283" target="_blank">Longitudinal mapping of cortical thickness measurements</a> (Journal of Alzheimer's Disease, 2019).
+  blurb: >-
+    We develop statistical methods for brain imaging and neural recordings,
+    with a focus on early detection and progression of Alzheimer's disease.
+    Projects range from cortical thickness biomarkers and longitudinal
+    imaging pipelines built on <a href="/software">ANTsX</a> to models for
+    high-dimensional neural activity recorded over months, as well as spatial
+    models for retinal imaging in glaucoma.
+
+- id: scalable
+  short: "Scalable inference"
+  name: Scalable inference
+  image: /images/research/scalable.jpg
+  image_alt: Time-scaled phylogenetic tree of SARS-CoV-2 genomes colored by inferred location
+  image_caption: A SARS-CoV-2 phylogeny colored by inferred ancestral location, from <a href="https://doi.org/10.1073/pnas.2318989121" target="_blank">On the surprising effectiveness of a simple matrix exponential derivative approximation</a> (PNAS, 2024).
+  blurb: >-
+    Bayesian models are only useful if we can fit them. We design gradients,
+    sparse and approximate likelihoods, and algorithms whose cost grows
+    gracefully with the size of the data, bringing full Bayesian inference
+    to problems with millions of observations.
+
+- id: parallel
+  short: "Parallel & quantum"
+  name: Parallel and quantum parallel computing
+  image: /images/research/quantum.png
+  image_alt: Curves showing the success probability of Grover's quantum search against the number of oracle evaluations
+  image_caption: Success probability of Grover's quantum search, from <a href="https://doi.org/10.1080/10618600.2023.2195890" target="_blank">A quantum parallel Markov chain Monte Carlo</a> (JCGS, 2023).
+  blurb: >-
+    We use GPUs, multicore CPUs and vectorized instructions to speed up
+    inference, and we study how quantum computers can accelerate Markov
+    chain Monte Carlo. Our <a href="/software">open-source libraries</a>,
+    including hpHawkes and MassiveMDS, put these speedups into practice.
+
+- id: mcmc
+  short: "MCMC"
+  name: Markov chain Monte Carlo
+  image: /images/research/mcmc.png
+  image_alt: A simplex whose vertices serve as Monte Carlo proposals for a Gaussian target
+  image_caption: One iteration of the simplicial sampler, from <a href="https://doi.org/10.1016/j.jmva.2022.105106" target="_blank">Generating MCMC proposals by randomly rotating the regular simplex</a> (JMVA, 2023).
+  blurb: >-
+    We develop and analyze new MCMC algorithms, especially multiproposal
+    methods that evaluate many candidate moves at once, along with
+    Hamiltonian and geometric samplers. This work spans theory, algorithm
+    design and applications.
+
+- id: hawkes
+  short: "Point processes"
+  name: Spatiotemporal point processes and public health
+  image: /images/research/hawkes.jpg
+  image_alt: Map of Washington, D.C., showing gunshot locations colored by posterior displacement
+  image_caption: Gunfire events in Washington, D.C., from <a href="http://dx.doi.org/10.1214/21-AOAS1517" target="_blank">Bayesian mitigation of spatial coarsening for a Hawkes model</a> (AOAS, 2022).
+  blurb: >-
+    Self-exciting Hawkes processes describe events that trigger more events,
+    such as gunfire, wildfire and viral contagion. We scale these models to
+    as many as one million COVID-19 cases, correct for coarsened event
+    locations, and link them to viral evolution.
+
+- id: geometry
+  short: "Geometric Bayes"
+  name: Geometric Bayes
+  image: /images/research/geometry.jpg
+  image_alt: A probability density on the sphere
+  image_caption: A squared-Dirichlet density on the sphere, from <a href="https://projecteuclid.org/euclid.ba/1572858051" target="_blank">Flexible Bayesian dynamic modeling of correlation and covariance matrices</a> (Bayesian Analysis, 2020).
+  blurb: >-
+    Many parameters live on curved spaces, such as covariance matrices,
+    spheres and probability densities. We use Riemannian and information
+    geometry to build priors and Monte Carlo methods that respect that
+    structure. This was the subject of Andrew's doctoral thesis,
+    <i>Geometric Bayes</i>.

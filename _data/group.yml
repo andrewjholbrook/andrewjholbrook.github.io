@@ -1,0 +1,94 @@
+# Lab members for the Group page.
+# Each person: name, role, expertise, links (label + url).
+# Alumni also take `now` (current position).
+# To add a headshot later, put a square image in /images/group/ and add
+#   photo: /images/group/lastname.jpg
+
+current:
+  - name: Andrew J. Holbrook
+    role: Principal investigator; Associate Professor of Biostatistics
+    expertise: Scalable Bayesian inference, MCMC, phylogenetics, neuroscience
+    links:
+      - {label: Google Scholar, url: "https://scholar.google.com/citations?user=0CGN0BoAAAAJ&hl=en"}
+      - {label: ORCID, url: "https://orcid.org/0000-0002-3558-200X"}
+      - {label: GitHub, url: "https://github.com/andrewjholbrook"}
+      - {label: CV, url: "/cv"}
+
+  - name: Reza Farzad
+    role: Postdoctoral scholar
+    expertise: Agentic AI and Bayesian statistics
+    links:
+      - {label: Google Scholar, url: "https://scholar.google.com/citations?user=ujzJqhEAAAAJ"}
+      - {label: ORCID, url: "https://orcid.org/0000-0001-6193-3398"}
+      - {label: LinkedIn, url: "https://www.linkedin.com/in/reza-farzad-eng"}
+
+  - name: Jasen Zhang
+    role: PhD candidate
+    expertise: Statistical models for high-dimensional neural recordings in Alzheimer's disease; spatiotemporal epidemic models
+    links:
+      - {label: Google Scholar, url: "https://scholar.google.com/citations?user=n2H30gQAAAAJ"}
+      - {label: LinkedIn, url: "https://www.linkedin.com/in/jasen-zhang"}
+
+  - name: Ryan O'Dell
+    role: PhD student
+    expertise: Models of longitudinal brain recordings to track Alzheimer's progression
+    links:
+      - {label: LinkedIn, url: "https://www.linkedin.com/in/ryan-o-dell"}
+
+  - name: Antoinette Fang
+    role: PhD student
+    expertise: Bayesian phylogenetics
+    links:
+      - {label: ORCID, url: "https://orcid.org/0009-0007-0659-2640"}
+      - {label: LinkedIn, url: "https://www.linkedin.com/in/antoinette-fang/"}
+
+  - name: Rithy Techavoan Yean
+    role: MDSH student
+    expertise: Synthetic spatiotemporal population data; author of the USPopulationSampler R package
+    links:
+      - {label: GitHub, url: "https://github.com/Techavoan"}
+      - {label: USPopulationSampler, url: "https://cran.r-project.org/package=USPopulationSampler"}
+      - {label: LinkedIn, url: "https://www.linkedin.com/in/rithy-techavoan-yean-852031228"}
+
+  - name: Xi Sophie Wu
+    role: Master's student
+    expertise: Markov chain Monte Carlo and stochastic processes
+    links:
+      - {label: LinkedIn, url: "https://www.linkedin.com/in/xi-sophia-wu-343650420/"}
+
+  - name: Hallie Shiotsu
+    role: Undergraduate, Applied Mathematics and Statistics
+    expertise: MCMC and quantum computing
+    links:
+      - {label: LinkedIn, url: "https://www.linkedin.com/in/hallie-shiotsu-6aaa84276/"}
+
+alumni:
+  - name: Richard Williams
+    role: PhD
+    expertise: Scalable generative models for weighted graphs
+    links:
+      - {label: "Scalable generative modeling of weighted graphs (TMLR 2025)", url: "https://openreview.net/forum?id=yWKkBOcD18"}
+
+  - name: Ami Sheth
+    role: PhD, 2026
+    expertise: Fast approximations to Bayesian dimension reduction of dissimilarity data
+    now: Exelixis
+    links:
+      - {label: "Sparse Bayesian MDS (Computational Statistics 2026)", url: "https://doi.org/10.1007/s00180-025-01696-1"}
+      - {label: LinkedIn, url: "https://www.linkedin.com/in/ami-sheth"}
+
+  - name: Guillermina Senn
+    role: Visiting Graduate Researcher, 2024 to 2025
+    expertise: Multiproposal and elliptical slice sampling; Bayesian deconvolution at scale
+    now: Norwegian University of Science and Technology
+    links:
+      - {label: "Multiproposal elliptical slice sampling (arXiv)", url: "https://arxiv.org/abs/2602.22358"}
+      - {label: "Bayesian semi-blind deconvolution at scale (arXiv)", url: "https://arxiv.org/abs/2601.09677"}
+
+  - name: Erica Su
+    role: PhD, 2023
+    expertise: Bayesian spatial longitudinal models for glaucoma progression
+    now: U.S. Food and Drug Administration
+    links:
+      - {label: Google Scholar, url: "https://scholar.google.com/citations?user=k83B2uEAAAAJ"}
+      - {label: ResearchGate, url: "https://www.researchgate.net/profile/Erica-Su"}

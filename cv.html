@@ -1,23 +1,10 @@
 ---
 layout: default
-title: Andrew Holbrook | CV
+title: Holbrook Lab | CV
 ---
-
-<div class="col-1">
-      </div>
-
-      <div class="col-9">
-
- <h3>My curriculum vitae:</h3>
-
-<style>
-/* Only resize the element if PDF is embedded */
-.pdfobject-container {
-   width: 1000px;
-   height: 800px;
-}
-</style>
+<h1>Curriculum vitae</h1>
+<p><a href="/CV.pdf" target="_blank">Download the CV as a PDF</a></p>
 
 <div id="cv"></div>
 <script src="/js/pdfobject.js"></script>
-<script>PDFObject.embed("CV.pdf", "#cv");</script>
+<script>PDFObject.embed("/CV.pdf", "#cv");</script>
