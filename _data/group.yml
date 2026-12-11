@@ -48,6 +48,7 @@ current:
   - name: Rithy Techavoan Yean
     role: MDSH student
     expertise: Data science and epidemiology
+    photo: /images/group/yean.jpg
     links:
       - {label: GitHub, url: "https://github.com/Techavoan"}
       - {label: USPopulationSampler, url: "https://cran.r-project.org/package=USPopulationSampler"}
