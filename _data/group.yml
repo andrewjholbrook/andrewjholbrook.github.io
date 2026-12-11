@@ -63,6 +63,7 @@ current:
   - name: Hallie Shiotsu
     role: Undergraduate, Applied Mathematics and Statistics
     expertise: MCMC and quantum computing
+    photo: /images/group/shiotsu.jpg
     links:
       - {label: LinkedIn, url: "https://www.linkedin.com/in/hallie-shiotsu-6aaa84276/"}
 
