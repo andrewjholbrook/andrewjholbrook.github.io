@@ -1,13 +1,14 @@
 # Lab members for the Group page.
 # Each person: name, role, expertise, links (label + url).
 # Alumni also take `now` (current position).
-# To add a headshot later, put a square image in /images/group/ and add
+# To add a headshot, put a square image (360 px) in /images/group/ and add
 #   photo: /images/group/lastname.jpg
 
 current:
   - name: Andrew J. Holbrook
     role: Principal investigator; Associate Professor of Biostatistics
     expertise: Scalable Bayesian inference, MCMC, phylogenetics, neuroscience
+    photo: /images/group/holbrook.jpg
     links:
       - {label: Google Scholar, url: "https://scholar.google.com/citations?user=0CGN0BoAAAAJ&hl=en"}
       - {label: ORCID, url: "https://orcid.org/0000-0002-3558-200X"}
@@ -17,6 +18,7 @@ current:
   - name: Reza Farzad
     role: Postdoctoral scholar
     expertise: Agentic AI and Bayesian statistics
+    photo: /images/group/farzad.jpg
     links:
       - {label: Google Scholar, url: "https://scholar.google.com/citations?user=ujzJqhEAAAAJ"}
       - {label: ORCID, url: "https://orcid.org/0000-0001-6193-3398"}
@@ -25,6 +27,7 @@ current:
   - name: Jasen Zhang
     role: PhD candidate
     expertise: Statistical models for high-dimensional neural recordings in Alzheimer's disease; spatiotemporal epidemic models
+    photo: /images/group/zhang.jpg
     links:
       - {label: Google Scholar, url: "https://scholar.google.com/citations?user=n2H30gQAAAAJ"}
       - {label: LinkedIn, url: "https://www.linkedin.com/in/jasen-zhang"}
@@ -81,6 +84,7 @@ alumni:
     role: Visiting Graduate Researcher, 2024 to 2025
     expertise: Multiproposal and elliptical slice sampling; Bayesian deconvolution at scale
     now: Norwegian Computing Center
+    photo: /images/group/senn.jpg
     links:
       - {label: Website, url: "https://guillerminasenn.github.io"}
       - {label: "Multiproposal elliptical slice sampling (arXiv)", url: "https://arxiv.org/abs/2602.22358"}
