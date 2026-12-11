@@ -398,6 +398,10 @@ ol.pubs li, ul.pubs li {
     object-fit: cover;
     margin: 0 14px 6px 0;
 }
+/* Keep the text in its own column beside the photo. */
+.person .body {
+    overflow: hidden;
+}
 .person:after {
     content: "";
     display: block;
