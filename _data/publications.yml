@@ -95,8 +95,9 @@
   venue: "Handbook of Markov Chain Monte Carlo, 2nd ed."
   book_url: "https://doi.org/10.1201/9781003453420"
   arxiv: "2410.17398"
+  pdf: "/papers/mcmchandbook.pdf"
   areas: [mcmc]
-  cite: "Glatt-Holtz N, <b>Holbrook A</b>, Krometis J, Mondaini C, <b>Sheth A</b>. \"Sacred and profane: from the involutive theory of MCMC to helpful Hamiltonian hacks.\" In Craiu, R.V., Vats, D., Jones, G.L., Brooks, S., Gelman, A., Meng, X.L. (eds.). <i><a href=\"https://doi.org/10.1201/9781003453420\" target=\"_blank\">Handbook of Markov Chain Monte Carlo, Second Edition</a></i>, (2026): Routledge."
+  cite: "Glatt-Holtz N, <b>Holbrook A</b>, Krometis J, Mondaini C, <b>Sheth A</b>. \"Sacred and profane: from the involutive theory of MCMC to helpful Hamiltonian hacks.\" In Craiu, R.V., Vats, D., Jones, G.L., Brooks, S., Gelman, A., Meng, X.L. (eds.). <i><a href=\"https://doi.org/10.1201/9781003453420\" target=\"_blank\">Handbook of Markov Chain Monte Carlo, Second Edition</a></i>, (2026): Routledge. <b><a href=\"/papers/mcmchandbook.pdf\" target=\"_blank\"> PDF</a></b>"
 
 - kind: chapter
   year: 2026
@@ -104,8 +105,9 @@
   venue: "Gun Violence: The Statistical Issues"
   book_url: "https://doi.org/10.1201/9781003430773"
   arxiv: "2607.16081"
+  pdf: "/papers/gun_chapter.pdf"
   areas: [scalable, hawkes]
-  cite: "Ko S, <b>Zhang J</b>, <b>Holbrook A</b>. “Scaling Hawkes Processes.” In Loeffler, C., Rosenberger, J.L., and Xue, L. (eds.). <i><a href=\"https://doi.org/10.1201/9781003430773\" target=\"_blank\">Gun Violence: The Statistical Issues</a></i>, (2026): Routledge."
+  cite: "Ko S, <b>Zhang J</b>, <b>Holbrook A</b>. “Scaling Hawkes Processes.” In Loeffler, C., Rosenberger, J.L., and Xue, L. (eds.). <i><a href=\"https://doi.org/10.1201/9781003430773\" target=\"_blank\">Gun Violence: The Statistical Issues</a></i>, (2026): Routledge. <b><a href=\"/papers/gun_chapter.pdf\" target=\"_blank\"> PDF</a></b>"
 
 - kind: chapter
   year: 2022
