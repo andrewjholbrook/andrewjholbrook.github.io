@@ -20,6 +20,13 @@
 
 - kind: preprint
   year: 2026
+  title: "Conditional graphical modeling of multivariate Cox processes"
+  arxiv: "2612.26877"
+  areas: [neuro, hawkes]
+  cite: "<b>Zhang J</b>, Xu S, Lee K-Y, Zwang T, <b>Holbrook A</b>, Li L. Conditional graphical modeling of multivariate Cox processes, (2026+)."
+
+- kind: preprint
+  year: 2026
   title: "Public Health Intelligence for Action: Lessons from the 2026 World Cup and a roadmap for the 2028 Games"
   medrxiv: "10.64898/2026.12.06.26369805"
   areas: [hawkes]
